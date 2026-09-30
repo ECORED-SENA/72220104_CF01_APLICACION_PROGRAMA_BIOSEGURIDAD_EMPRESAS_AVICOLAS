@@ -259,7 +259,7 @@
       p.mb-5 A continuación, se presenta un pódcast que permite reconocer los principales riesgos laborales presentes en las empresas avícolas, así como las medidas preventivas y de control que deben implementarse en el marco del Sistema de Gestión de Seguridad y Salud en el Trabajo.
       figure(data-aos="zoom-in").mb-5
         .video
-          iframe(width="560" height="315" src="https://www.youtube.com/embed/2L91WMqw96A" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+          iframe(width="560" height="315" src="https://www.youtube.com/embed/vsJjXCDyres?si=AEGnJ6lww6SUsEE_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
         figcaption Video. Riesgos laborales y medidas de prevención en empresas avícolas
       .titulo-tercer-nivel.mb-5(data-aos="fade-right")
         img.titulo-tercer-nivel__icon(src='@/assets/curso/temas/t4/img19.png')
