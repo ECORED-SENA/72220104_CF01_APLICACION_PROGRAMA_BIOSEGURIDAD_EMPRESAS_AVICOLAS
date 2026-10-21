@@ -6,7 +6,7 @@
       .row.justify-content-center
         .col-lg-10.mb-5.bgs.p-4.brad
           figure
-            img(src="@/assets/curso/sintesis.svg", alt=" ")
+            img(src="@/assets/curso/sintesis.svg", alt=" Síntesis sobre la aplicación del programa de bioseguridad en empresas avícolas, organizado en bioseguridad avícola, principios, POES y BPA, control de ingreso y SST, equipos e insumos, limpieza y desinfección, manejo de residuos y mortalidad, y control de plagas y vectores.")
         .col-auto
           a.anexo.mb-5(:href="obtenerLink('/downloads/Sintesis.pdf')" target="_blank")
             .anexo__icono
