@@ -70,7 +70,7 @@ export default {
         nombreRuta: 'tema2',
         numero: '2',
         titulo:
-          'Prácticas Operativas Estandarizadas Sanitarias (POES) y Buenas Prácticas Avícolas (BPA)',
+          'Procedimientos Operativos Estandarizados Sanitarios (POES) y Buenas Prácticas Avícolas (BPA)',
         desarrolloContenidos: true,
         subMenu: [
           {
@@ -493,7 +493,7 @@ export default {
         {
           nombre: 'Claudia Johanna Gómez Pérez',
           cargo:
-            'Profesional 06 - Responsable ecosistema virtual de recursos educativos digitales',
+            'Profesional G06. Responsable ecosistema virtual de recursos educativos digitales',
           centro: 'Centro Agroturístico - Regional Santander',
         },
       ],
@@ -545,14 +545,26 @@ export default {
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
         {
+          nombre: 'Juan Pablo Rojas Polania',
+          cargo: 'Animador y productor multimedia',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
+        },
+        {
+          nombre: 'Carlos Eduardo Garavito Parada',
+          cargo: 'Animador y productor multimedia',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
+        },
+        {
           nombre: 'María Carolina Tamayo López',
-          cargo: 'Locución',
+          cargo: 'Locutora',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
         {
           nombre: 'German Acosta Ramos',
-          cargo: 'Locución',
+          cargo: 'Locutor',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
@@ -564,7 +576,7 @@ export default {
       autores: [
         {
           nombre: 'Aixa Natalia Sendoya Fernández',
-          cargo: 'Validador de recursos educativos digitales',
+          cargo: 'Validadora de recursos educativos digitales',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },

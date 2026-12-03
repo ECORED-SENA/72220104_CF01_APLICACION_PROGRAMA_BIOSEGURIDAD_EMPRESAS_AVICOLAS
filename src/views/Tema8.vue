@@ -2,13 +2,13 @@
   .curso-main-container.pb-3
     BannerInterno
     .container.tarjeta.tarjeta--blanca.p-4.p-md-5.mb-5
-      .titulo-principal.color-acento-contenido
+      .titulo-principal.color-acento-contenido(data-aos="flip-up")
         .titulo-principal__numero
           span 8
         h1 Manejo de residuos y mortalidad
-      p El manejo adecuado de los residuos y de la mortalidad constituye uno de los componentes fundamentales del programa de bioseguridad en las empresas avícolas. La acumulación, disposición inadecuada o eliminación incorrecta de estos materiales favorece la proliferación de microorganismos patógenos, insectos, roedores y otros vectores capaces de transmitir enfermedades a las aves, al personal y al ambiente. Además, puede generar contaminación del suelo, del agua y del aire, ocasionando impactos negativos sobre la salud pública y el ecosistema.
-      .row.justify-content-center.align-items-center.mb-5
-        .col-xl.mb-4.mb-lg-0
+      p(data-aos="fade-left") El manejo adecuado de los residuos y de la mortalidad constituye uno de los componentes fundamentales del programa de bioseguridad en las empresas avícolas. La acumulación, disposición inadecuada o eliminación incorrecta de estos materiales favorece la proliferación de microorganismos patógenos, insectos, roedores y otros vectores capaces de transmitir enfermedades a las aves, al personal y al ambiente. Además, puede generar contaminación del suelo, del agua y del aire, ocasionando impactos negativos sobre la salud pública y el ecosistema.
+      .row.justify-content-center.align-items-center.mb-0
+        .col-xl.mb-4.mb-lg-0(data-aos="fade-right")
           .row.align-items-center.mb-3
             .col-xl-auto
               figure
@@ -18,13 +18,14 @@
               p.mb-0 El manejo responsable de la mortalidad y de los residuos permite disminuir los riesgos epidemiológicos, mejorar las condiciones higiénicas de la explotación, facilitar la certificación en #[b Buenas Prácticas Avícolas (BPA)] y fortalecer la sostenibilidad ambiental de la empresa.
         .col-xl-auto.col-md-9(data-aos="fade-left")
           figure
-            img(src='@/assets/curso/temas/t8/img2.png', alt='' style="width: 300px").m-auto
+            img(src='@/assets/curso/temas/t8/img2.png', alt='' style="width: 280px").m-auto
+      Separador
       #t_8_1.titulo-segundo.color-acento-contenido(data-aos="fade-right")
         h2 8.1 Clasificación de residuos
-      p.mb-5 En una empresa avícola se generan diversos tipos de residuos derivados de las actividades productivas, sanitarias, administrativas y de mantenimiento. Su correcta clasificación facilita el almacenamiento, el tratamiento y la disposición final, evitando riesgos sanitarios y ambientales. A continuación, se relacionan los principales tipos de residuos generados en una granja avícola, algunos ejemplos y el manejo recomendado.
+      p.mb-4(data-aos="fade-left") En una empresa avícola se generan diversos tipos de residuos derivados de las actividades productivas, sanitarias, administrativas y de mantenimiento. Su correcta clasificación facilita el almacenamiento, el tratamiento y la disposición final, evitando riesgos sanitarios y ambientales. A continuación, se relacionan los principales tipos de residuos generados en una granja avícola, algunos ejemplos y el manejo recomendado.
       .bg-2
         .px-5
-          .row.justify-content-center.mb-5
+          .row.justify-content-center.mb-4
             .col-xl-10
               .titulo-sexto.color-acento-contenido.mb-2(data-aos="fade-right")
                 h5 Tabla 21.
@@ -53,8 +54,8 @@
                       td.ajuste-border-tabla.texto-left.text-weight-bold Especiales
                       td.ajuste-border-tabla.texto-left Aceites usados, baterías y luminarias.
                       td.texto-left Disposición según normativa ambiental.
-          p.mb-5 Esta clasificación permite establecer un manejo diferenciado según las características de cada residuo y facilita su aprovechamiento o disposición segura. La separación en la fuente también requiere identificar los recipientes de acuerdo con el código de colores correspondiente.
-          .row.justify-content-center.mb-5
+          p.mb-4(data-aos="fade-left") Esta clasificación permite establecer un manejo diferenciado según las características de cada residuo y facilita su aprovechamiento o disposición segura. La separación en la fuente también requiere identificar los recipientes de acuerdo con el código de colores correspondiente.
+          .row.justify-content-center.mb-4
             .col-xl-3.col-md-9.mb-4.mb-lg-0(data-aos="fade-right")
               .caja-6.h-100
                 .row.justify-content-center.mb-3
@@ -91,14 +92,14 @@
                   h4.text-center Rojo, cuando aplique
                   .caja-6_p
                     p.mb-0.text-center Residuos biosanitarios o peligrosos.
-      p.mb-0 La correcta identificación de los recipientes facilita la separación desde el lugar donde se genera el residuo y disminuye el riesgo de mezclas que dificulten su posterior manejo.
+      p.mb-0(data-aos="fade-left") La correcta identificación de los recipientes facilita la separación desde el lugar donde se genera el residuo y disminuye el riesgo de mezclas que dificulten su posterior manejo.
       Separador
       #t_8_2.titulo-segundo.color-acento-contenido(data-aos="fade-right")
         h2 8.2 Disposición final
-      p.mb-5 La disposición final consiste en el conjunto de actividades destinadas a eliminar o aprovechar los residuos sin generar riesgos para la salud animal, humana o el medio ambiente. Antes de la disposición final, debe realizarse el almacenamiento temporal en recipientes resistentes, identificados y ubicados en áreas protegidas del ingreso de animales, aves silvestres e insectos.
-      .row.justify-content-center.align-items-center.mb-5
-        .col-xl
-          .caja-1(data-aos="fade-right").mb-3
+      p.mb-4(data-aos="fade-left") La disposición final consiste en el conjunto de actividades destinadas a eliminar o aprovechar los residuos sin generar riesgos para la salud animal, humana o el medio ambiente. Antes de la disposición final, debe realizarse el almacenamiento temporal en recipientes resistentes, identificados y ubicados en áreas protegidas del ingreso de animales, aves silvestres e insectos.
+      .row.justify-content-center.align-items-center.mb-4
+        .col-xl(data-aos="fade-right")
+          .caja-1.mb-3
             p.mb-0 Los residuos orgánicos pueden destinarse al compostaje, biodigestión o aprovechamiento agrícola cuando cumplen las condiciones sanitarias establecidas. Los residuos reciclables deben entregarse a gestores autorizados, mientras que los residuos peligrosos requieren manejo especializado conforme a la legislación ambiental.
           p.mb-0 La quema a cielo abierto, el abandono de residuos y el vertimiento en fuentes hídricas constituyen prácticas prohibidas debido a sus efectos negativos sobre la salud pública y el ambiente. A continuación, se relacionan los principales métodos de disposición final, su aplicación y el beneficio asociado:
         .col-xl-auto.col-md-9.mb-4.mb-lg-0(data-aos="fade-left")
@@ -106,7 +107,7 @@
             img(src='@/assets/curso/temas/t8/img7.jpg', alt='' style="width: 500px").m-auto
       .bg-2
         .px-5
-          .row.justify-content-center.mb-5
+          .row.justify-content-center.mb-4
             .col-xl-8
               .titulo-sexto.color-acento-contenido.mb-2(data-aos="fade-right")
                 h5 Tabla 22.
@@ -139,17 +140,17 @@
                       td.ajuste-border-tabla.texto-left.text-weight-bold Relleno sanitario autorizado
                       td.ajuste-border-tabla.texto-left Residuos no aprovechables.
                       td.texto-left Disposición segura.
-          p.mb-0 La selección del método debe realizarse de acuerdo con el tipo de residuo, sus características y las disposiciones sanitarias y ambientales aplicables.
+          p.mb-0(data-aos="fade-left") La selección del método debe realizarse de acuerdo con el tipo de residuo, sus características y las disposiciones sanitarias y ambientales aplicables.
           Separador
-          #t_8_3.titulo-segundo.color-acento-contenido(data-aos="fade-right")
+          #t_8_3.titulo-segundo.color-acento-contenido
             h2 8.3 Manejo de mortalidad
-      p.mb-5 La mortalidad forma parte del proceso productivo y debe manejarse mediante protocolos estrictos que impidan la diseminación de enfermedades. Las aves muertas deben retirarse de los galpones varias veces al día, utilizando recipientes exclusivos y evitando su contacto con aves vivas, alimento o equipos de producción. Posteriormente, deben trasladarse al sitio destinado para su tratamiento o disposición final, siguiendo rutas previamente establecidas para evitar la contaminación cruzada. Dependiendo de la infraestructura de la empresa y de la normatividad vigente, la mortalidad puede manejarse mediante compostaje, incineración autorizada, rendering u otros métodos aprobados por la autoridad competente.
-      .row.justify-content-center.align-items-center.mb-5
+      p.mb-4(data-aos="fade-right") La mortalidad forma parte del proceso productivo y debe manejarse mediante protocolos estrictos que impidan la diseminación de enfermedades. Las aves muertas deben retirarse de los galpones varias veces al día, utilizando recipientes exclusivos y evitando su contacto con aves vivas, alimento o equipos de producción. Posteriormente, deben trasladarse al sitio destinado para su tratamiento o disposición final, siguiendo rutas previamente establecidas para evitar la contaminación cruzada. Dependiendo de la infraestructura de la empresa y de la normatividad vigente, la mortalidad puede manejarse mediante compostaje, incineración autorizada, rendering u otros métodos aprobados por la autoridad competente.
+      .row.justify-content-center.align-items-center.mb-4
         .col-xl-auto.col-md-9.mb-4.mb-lg-0(data-aos="fade-right")
           figure
             img(src='@/assets/curso/temas/t8/img8.png', alt='' style="width: 440px").m-auto
-        .col-xl
-          .caja-1.color-2.ajuste-2(data-aos="fade-left")
+        .col-xl(data-aos="fade-left")
+          .caja-1.color-2.ajuste-2
             p Todo procedimiento debe registrarse indicando fecha, cantidad de aves, posible causa de muerte, tratamiento aplicado y responsable de la actividad. El manejo de la mortalidad debe desarrollarse mediante una secuencia organizada:
             ul.fa-ul.estilo___ul.mb-0
               li.mb-0
@@ -180,8 +181,8 @@
                 span.fa-li
                   i.fas.fa-feather-alt
                 | Desinfectar los equipos utilizados.
-      p.mb-5 El cumplimiento de esta secuencia permite reducir el contacto de la mortalidad con las áreas productivas y mantener la trazabilidad de las actividades realizadas. Los métodos de disposición presentan características particulares que deben considerarse antes de su implementación: 
-      TabsC.color-acento-contenido.mb-5(data-aos="zoom-in")
+      p.mb-4(data-aos="fade-left") El cumplimiento de esta secuencia permite reducir el contacto de la mortalidad con las áreas productivas y mantener la trazabilidad de las actividades realizadas. Los métodos de disposición presentan características particulares que deben considerarse antes de su implementación: 
+      TabsC.color-acento-contenido.mb-4(data-aos="zoom-in")
         .py-3.py-md-4(titulo="Compostaje")
           .row.justify-content-center.align-items-center
             .col-xl-5.order-2.order-lg-1
@@ -190,7 +191,7 @@
             .col-xl-7.order-1.order-lg-2.mb-4.mb-lg-0
               h4.txt--purpura.mb-4 Compostaje
               p.mb-0 Presenta bajo costo y permite el aprovechamiento del material. Requiere control de temperatura.
-        .py-3.py-md-4(titulo="Rendering")
+        .py-3.py-md-4(titulo="<i>Rendering</i>")
           .row.justify-content-center.align-items-center
             .col-xl-5.order-2.order-lg-1
               figure
@@ -218,9 +219,9 @@
       Separador
       #t_8_4.titulo-segundo.color-acento-contenido(data-aos="fade-right")
         h2 8.4 Sanitización de la pollinaza y gallinaza
-      .row.justify-content-center.align-items-center.mb-5
-        .col-xl
-          .caja-1.color-3(data-aos="fade-right").mb-3
+      .row.justify-content-center.align-items-center.mb-4
+        .col-xl(data-aos="fade-right")
+          .caja-1.color-3.mb-3
             p.mb-0 La pollinaza y la gallinaza constituyen subproductos de la producción avícola con alto contenido de materia orgánica y nutrientes, pero también pueden contener microorganismos patógenos, huevos de parásitos, hongos y residuos de medicamentos veterinarios. Su manejo inadecuado favorece la proliferación de moscas y roedores, la generación de malos olores y la contaminación ambiental.
           p.mb-0 La sanitización busca disminuir la carga microbiana mediante procesos controlados como el compostaje, la fermentación o el tratamiento térmico. El compostaje es uno de los métodos más utilizados porque permite alcanzar temperaturas superiores a 55 °C durante varios días, suficientes para reducir significativamente la presencia de microorganismos patógenos. El producto obtenido puede emplearse como fertilizante orgánico cuando cumple las condiciones sanitarias establecidas. A continuación, se relacionan los principales beneficios asociados con el proceso de compostaje.
         .col-xl-auto.col-md-9.mb-4.mb-lg-0(data-aos="fade-left")
@@ -228,7 +229,7 @@
             img(src='@/assets/curso/temas/t8/img13.jpg', alt='' style="width: 500px").m-auto
       .bg-carrusel
         .px-5
-          .row.align-items-center.mb-5
+          .row.align-items-center.mb-4
             .col-xl-4(data-aos="fade-right")
               figure.d-none.d-xl-block
                 img(src='@/assets/curso/temas/t8/img14.png', alt='' style="max-width: 400px").m-auto
@@ -264,10 +265,10 @@
                       img(src='@/assets/curso/temas/t8/img19.png').m-auto
                   h4.mb-3.estilo-text Disminuye moscas
                   p.mb-0.text-center Mejor control sanitario.
-      p.mb-5 Estos beneficios permiten relacionar el tratamiento sanitario de los residuos orgánicos con su posible aprovechamiento y con la reducción de impactos ambientales. Para que el proceso se desarrolle adecuadamente, deben controlarse diferentes parámetros:
+      p.mb-4(data-aos="fade-right") Estos beneficios permiten relacionar el tratamiento sanitario de los residuos orgánicos con su posible aprovechamiento y con la reducción de impactos ambientales. Para que el proceso se desarrolle adecuadamente, deben controlarse diferentes parámetros:
       .bg-2
         .px-5
-          .row.justify-content-center.mb-5
+          .row.justify-content-center.mb-4
             .col-xl-8
               .titulo-sexto.color-acento-contenido.mb-2(data-aos="fade-right")
                 h5 Tabla 23.
@@ -294,22 +295,22 @@
                     tr.ajuste-color-tabla
                       td.ajuste-border-tabla.texto-left.text-weight-bold Tiempo aproximado
                       td.texto-left Según las condiciones del proceso y el monitoreo técnico.
-          p.mb-0 El seguimiento de estos parámetros permite controlar las condiciones del proceso y determinar los ajustes requeridos durante el compostaje.
+          p.mb-0(data-aos="fade-right") El seguimiento de estos parámetros permite controlar las condiciones del proceso y determinar los ajustes requeridos durante el compostaje.
           Separador
           #t_8_5.titulo-segundo.color-acento-contenido(data-aos="fade-right")
             h2 8.5 Normatividad ambiental
-      .row.justify-content-center.align-items-center.mb-5
+      .row.justify-content-center.align-items-center.mb-4
         .col-xl.mb-4.mb-lg-0
           .caja-5.color-4(data-aos="fade-right")
             p.mb-0 El manejo de residuos en empresas avícolas debe desarrollarse conforme a la legislación sanitaria y ambiental colombiana, garantizando la protección de los recursos naturales y la prevención de la contaminación. La empresa debe elaborar procedimientos documentados para la separación, el almacenamiento, el transporte, el tratamiento y la disposición final de los residuos, así como mantener registros que evidencien el cumplimiento de la normatividad.
         .col-xl-auto.col-md-9.mb-4.mb-lg-0(data-aos="zoom-in")
           figure
             img(src='@/assets/curso/temas/t8/img20.jpg', alt='' style="width: 400px").m-auto
-        .col-xl
+        .col-xl(data-aos="fade-left")
           p.mb-0 Cuando se generen residuos peligrosos, estos deberán entregarse únicamente a gestores autorizados y deberán conservarse los respectivos soportes de disposición final. Las inspecciones periódicas permiten comprobar el cumplimiento de los programas ambientales y corregir oportunamente cualquier desviación identificada. La gestión de los residuos requiere responsabilidades definidas para las diferentes actividades desarrolladas dentro de la explotación.
       .bg-2
         .px-5
-          .row.justify-content-center.mb-5
+          .row.justify-content-center.mb-4
             .col-xl-8
               .titulo-sexto.color-acento-contenido.mb-2(data-aos="fade-right")
                 h5 Tabla 24.
@@ -339,10 +340,10 @@
                     tr.ajuste-color-tabla
                       td.ajuste-border-tabla.texto-left.text-weight-bold Comprobar el cumplimiento.
                       td.texto-left Médico veterinario o responsable técnico.
-          p La asignación de responsabilidades facilita el seguimiento de las actividades y permite identificar a los encargados de cada componente del programa. La gestión documental también constituye un elemento esencial para garantizar la trazabilidad. Entre los principales registros se encuentran los siguientes:
+          p(data-aos="fade-right") La asignación de responsabilidades facilita el seguimiento de las actividades y permite identificar a los encargados de cada componente del programa. La gestión documental también constituye un elemento esencial para garantizar la trazabilidad. Entre los principales registros se encuentran los siguientes:
           .bg-carrusel
             .px-5
-              .row.align-items-center.mb-5
+              .row.align-items-center.mb-4
                 .col-xl-4(data-aos="fade-right")
                   figure.d-none.d-xl-block
                     img(src='@/assets/curso/temas/t8/img21.png', alt='' style="max-width: 400px").m-auto
@@ -378,7 +379,7 @@
                           img(src='@/assets/curso/temas/t8/img26.png').m-auto
                       h4.mb-3.estilo-text Inspección sanitaria
                       p.mb-0.text-center Hallazgos y acciones correctivas.
-      p.mb-5 Estos registros permiten documentar las actividades realizadas, sustentar el cumplimiento de los procedimientos y facilitar el seguimiento sanitario y ambiental.
+      p.mb-5(data-aos="fade-right") Estos registros permiten documentar las actividades realizadas, sustentar el cumplimiento de los procedimientos y facilitar el seguimiento sanitario y ambiental.
       .titulo-tercer-nivel.mb-5(data-aos="fade-right")
         img.titulo-tercer-nivel__icon(src='@/assets/curso/temas/t4/img19.png')
         h3.titulo-tercer-nivel__text.mb-0.px-0.py-2 Recomendaciones técnicas
@@ -429,10 +430,10 @@
       .titulo-tercer-nivel.mb-5(data-aos="fade-right")
         img.titulo-tercer-nivel__icon(src='@/assets/curso/temas/t4/img19.png')
         h3.titulo-tercer-nivel__text.mb-0.px-0.py-2 Normatividad aplicable
-      p.mb-5 El manejo de residuos, mortalidad y subproductos avícolas debe articularse con las disposiciones sanitarias, ambientales y de Seguridad y Salud en el Trabajo aplicables a la explotación. A continuación, se relacionan los referentes incluidos en el contenido fuente.
+      p.mb-4(data-aos="fade-right") El manejo de residuos, mortalidad y subproductos avícolas debe articularse con las disposiciones sanitarias, ambientales y de Seguridad y Salud en el Trabajo aplicables a la explotación. A continuación, se relacionan los referentes incluidos en el contenido fuente.
       .bg-2
         .px-5
-          .row.justify-content-center.mb-5
+          .row.justify-content-center.mb-4
             .col-xl-10
               .titulo-sexto.color-acento-contenido.mb-2(data-aos="fade-right")
                 h5 Tabla 25.
@@ -463,8 +464,8 @@
                       td.ajuste-border-tabla.texto-left.text-weight-bold Lineamientos técnicos del ICA sobre buenas prácticas avícolas
                       td.texto-left Manejo sanitario de residuos, mortalidad y subproductos avícolas.
           .row.justify-content-center.align-items-center.mb-0
-            .col-xl
-              .caja-1.color-2(data-aos="fade-right").mb-3
+            .col-xl(data-aos="fade-right")
+              .caja-1.color-2.mb-3
                 p.mb-0 La aplicación articulada de estos referentes, junto con los procedimientos internos y los registros correspondientes, fortalece la gestión sanitaria y ambiental de la empresa avícola. El manejo adecuado de los residuos y de la mortalidad constituye una estrategia indispensable para preservar la bioseguridad de las empresas avícolas, prevenir la diseminación de enfermedades y reducir el impacto ambiental de la producción.
               p.mb-0 La correcta clasificación, el almacenamiento, el tratamiento y la disposición final de los residuos, junto con la aplicación de protocolos para el retiro y manejo de aves muertas, fortalecen las Buenas Prácticas Avícolas (BPA), favorecen la sostenibilidad de la explotación y contribuyen al cumplimiento de la normativa sanitaria y ambiental vigente.
             .col-xl-auto.col-md-9.mb-4.mb-lg-0(data-aos="fade-left")

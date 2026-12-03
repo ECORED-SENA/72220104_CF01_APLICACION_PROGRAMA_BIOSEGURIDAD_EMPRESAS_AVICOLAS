@@ -2,14 +2,14 @@
   .curso-main-container.pb-3
     BannerInterno
     .container.tarjeta.tarjeta--blanca.p-4.p-md-5.mb-5
-      .titulo-principal.color-acento-contenido
+      .titulo-principal.color-acento-contenido(data-aos="flip-up")
         .titulo-principal__numero
           span 6
         h1 Limpieza y desinfección
       .caja-1.color-3(data-aos="zoom-in").mb-3
         p.mb-0 La limpieza y la desinfección constituyen uno de los pilares fundamentales del programa de bioseguridad en las empresas avícolas, ya que permiten reducir la carga microbiana presente en instalaciones, equipos, herramientas y superficies, disminuyendo el riesgo de aparición y propagación de enfermedades.
-      .row.justify-content-center.align-items-center.mb-3
-        .col-xl.mb-4.mb-lg-0
+      .row.justify-content-center.align-items-center.mb-4
+        .col-xl.mb-4.mb-lg-0(data-aos="fade-right")
           .row.align-items-center.mb-3
             .col-xl-auto
               figure
@@ -21,22 +21,22 @@
         .col-xl-auto.col-md-9(data-aos="fade-left")
           figure
             img(src='@/assets/curso/temas/t6/img2.png', alt='' style="width: 250px").m-auto
-      p.mb-0 La aplicación correcta de estas prácticas contribuye al bienestar animal, mejora la productividad, reduce el uso de medicamentos veterinarios, fortalece la inocuidad de los productos avícolas y facilita el cumplimiento de los requisitos establecidos por el #[b Instituto Colombiano Agropecuario (ICA)] para la certificación de granjas bioseguras.
+      p.mb-0(data-aos="fade-right") La aplicación correcta de estas prácticas contribuye al bienestar animal, mejora la productividad, reduce el uso de medicamentos veterinarios, fortalece la inocuidad de los productos avícolas y facilita el cumplimiento de los requisitos establecidos por el #[b Instituto Colombiano Agropecuario (ICA)] para la certificación de granjas bioseguras.
       Separador
-      #t_6_1.titulo-segundo.color-acento-contenido(data-aos="fade-right")
+      #t_6_1.titulo-segundo.color-acento-contenido
         h2 6.1 Conceptos y métodos
-      .row.justify-content-center.align-items-center.mb-5
+      .row.justify-content-center.align-items-center.mb-4
         .col-xl.mb-4.mb-lg-0
           .caja-5.color-4(data-aos="fade-right")
             p.mb-0 La #[b limpieza] es el proceso mediante el cual se elimina la suciedad visible, los restos de alimento, el polvo, la grasa, la materia orgánica y otros contaminantes presentes en las instalaciones, equipos y utensilios. Este procedimiento se realiza utilizando agua, detergentes, acción mecánica y, cuando es necesario, equipos de lavado a presión.
         .col-xl-auto.col-md-9.mb-4.mb-lg-0(data-aos="zoom-in")
           figure
             img(src='@/assets/curso/temas/t6/img3.jpg', alt='' style="width: 400px").m-auto
-        .col-xl-3
+        .col-xl-3(data-aos="fade-left")
           p.mb-0 La #[b desinfección] consiste en la aplicación de agentes físicos o químicos destinados a destruir o inactivar microorganismos patógenos presentes sobre superficies previamente limpias. Su objetivo es reducir la carga microbiana a niveles seguros para la producción avícola.
-      .row.justify-content-center.align-items-center.mb-5
-        .col-xl.mb-4.mb-lg-0
-          .caja-1.color-2.ajuste-5(data-aos="fade-right")
+      .row.justify-content-center.align-items-center.mb-4
+        .col-xl.mb-4.mb-lg-0(data-aos="fade-right")
+          .caja-1.color-2.ajuste-5
             p En las explotaciones avícolas se emplean diferentes métodos de limpieza y desinfección, de acuerdo con las características de las instalaciones, los materiales utilizados, el nivel de contaminación y el tipo de microorganismo que se requiere controlar. Entre los principales métodos se encuentran:
             ul.fa-ul.estilo___ul.mb-0
               li.mb-2
@@ -78,10 +78,10 @@
         .col-xl-auto.col-md-9(data-aos="fade-left")
           figure
             img(src='@/assets/curso/temas/t6/img4.jpg', alt='' style="width: 500px").m-auto
-      p.mb-5 Cada método debe seleccionarse considerando el tipo de superficie, el nivel de contaminación, el microorganismo que se requiere controlar y las recomendaciones del fabricante de los productos utilizados. A continuación, se establecen las principales diferencias entre los procesos de limpieza y desinfección.
+      p.mb-4(data-aos="fade-right") Cada método debe seleccionarse considerando el tipo de superficie, el nivel de contaminación, el microorganismo que se requiere controlar y las recomendaciones del fabricante de los productos utilizados. A continuación, se establecen las principales diferencias entre los procesos de limpieza y desinfección.
       .bg-2
         .px-5
-          .row.justify-content-center.mb-5
+          .row.justify-content-center.mb-4
             .col-xl-4.col-md-9.mb-4.mb-lg-0(data-aos="fade-right")
               .caja-6.h-100
                 .row.justify-content-center.mb-3
@@ -116,10 +116,10 @@
                         span.fa-li
                           i.fas.fa-feather-alt
                         | Superficie sanitizada.
-          p.mb-5 La limpieza constituye una condición previa para que el proceso de desinfección alcance la eficacia esperada. Los métodos de limpieza se seleccionan de acuerdo con las características de la suciedad, las superficies y los equipos intervenidos.
+          p.mb-4(data-aos="fade-left") La limpieza constituye una condición previa para que el proceso de desinfección alcance la eficacia esperada. Los métodos de limpieza se seleccionan de acuerdo con las características de la suciedad, las superficies y los equipos intervenidos.
           .bg-carrusel
             .px-5
-              .row.align-items-center.mb-5
+              .row.align-items-center.mb-4
                 .col-xl-4(data-aos="fade-right")
                   figure.d-none.d-xl-block
                     img(src='@/assets/curso/temas/t6/img7.png', alt='' style="max-width: 400px").m-auto
@@ -161,10 +161,10 @@
                           img(src='@/assets/curso/temas/t6/img13.svg' style="max-width: 90px").m-auto
                       h4.mb-3.estilo-text Aspirado
                       p.mb-0.text-center Se emplea en áreas con polvo fino y contribuye a reducir la dispersión de partículas.
-      p.mb-5 Después de la limpieza pueden aplicarse diferentes métodos de desinfección, según las características del área o elemento tratado.
+      p.mb-4(data-aos="fade-left") Después de la limpieza pueden aplicarse diferentes métodos de desinfección, según las características del área o elemento tratado.
       .bg-carrusel
         .px-5
-          .row.align-items-center.mb-5
+          .row.align-items-center.mb-4
             .col-xl-8(data-aos="fade-right")
               SlyderF(columnas="col-lg-6 col-xl-6")
                 .tarjeta.color-acento-botones.fit___card-sinbordes
@@ -200,14 +200,14 @@
             .col-xl-4(data-aos="fade-left")
               figure.d-none.d-xl-block
                 img(src='@/assets/curso/temas/t6/img19.png', alt='' style="max-width: 400px").m-auto
-      p.mb-0 La selección del método debe responder al procedimiento establecido y a las recomendaciones técnicas aplicables a cada producto.
+      p.mb-0(data-aos="fade-left") La selección del método debe responder al procedimiento establecido y a las recomendaciones técnicas aplicables a cada producto.
       Separador
-      #t_6_2.titulo-segundo.color-acento-contenido(data-aos="fade-right")
+      #t_6_2.titulo-segundo.color-acento-contenido
         h2 6.2 Técnicas y protocolos
-      p.mb-5 A continuación, se presenta un pódcast sobre los procedimientos de limpieza, desinfección y vacío sanitario en instalaciones avícolas, destacando las etapas que deben desarrollarse de manera ordenada para mantener adecuadas condiciones de bioseguridad y reducir los riesgos de contaminación.
-      .row.align-items-center.m-0.mb-5
-        .col-xl
-          .row.align-items-center.justify-content-center.caja-7(data-aos="zoom-in")
+      p.mb-4(data-aos="fade-left") A continuación, se presenta un pódcast sobre los procedimientos de limpieza, desinfección y vacío sanitario en instalaciones avícolas, destacando las etapas que deben desarrollarse de manera ordenada para mantener adecuadas condiciones de bioseguridad y reducir los riesgos de contaminación.
+      .row.align-items-center.m-0.mb-4
+        .col-xl(data-aos="zoom-in")
+          .row.align-items-center.justify-content-center.caja-7
             .col-auto.mb-4.mb-lg-0
               figure(data-aos="fade-right")
                 img(src="@/assets/curso/temas/t6/img20.svg" style="max-width: 220px").m-auto
@@ -219,13 +219,13 @@
                   @audio-hover="mostrarIndicadorTarjetaAudio = false"
                 )
                   .indicador--click(v-if="mostrarIndicadorTarjetaAudio")
-        .col-xl-auto.d-none.d-xl-block
-          figure(data-aos="fade-left")
+        .col-xl-auto.d-none.d-xl-block(data-aos="fade-left")
+          figure
             img(src="@/assets/curso/temas/t6/img21.png" style="max-width: 510px").m-auto
-      p.mb-5 El cumplimiento de esta secuencia permite reducir progresivamente la carga de contaminantes y conservar evidencia documental de las actividades realizadas. La frecuencia de cada actividad depende del área, del equipo y del momento del ciclo productivo.
+      p.mb-4(data-aos="fade-left") El cumplimiento de esta secuencia permite reducir progresivamente la carga de contaminantes y conservar evidencia documental de las actividades realizadas. La frecuencia de cada actividad depende del área, del equipo y del momento del ciclo productivo.
       .bg-2
         .px-5
-          .row.justify-content-center.mb-5
+          .row.justify-content-center.mb-4
             .col-xl-6
               .titulo-sexto.color-acento-contenido.mb-2(data-aos="fade-right")
                 h5 Tabla 10.
@@ -258,14 +258,14 @@
                     tr.ajuste-color-tabla
                       td.ajuste-border-tabla.texto-left.text-weight-bold Desinfección de vehículos
                       td.texto-left Cada ingreso
-          p.mb-0 La programación de estas actividades facilita el cumplimiento de los protocolos y permite mantener condiciones sanitarias adecuadas durante el ciclo productivo.
+          p.mb-0(data-aos="fade-left") La programación de estas actividades facilita el cumplimiento de los protocolos y permite mantener condiciones sanitarias adecuadas durante el ciclo productivo.
           Separador
           #t_6_3.titulo-segundo.color-acento-contenido(data-aos="fade-right")
             h2 6.3 Detergentes y desinfectantes
-      p.mb-5 Los #[b detergentes] son sustancias químicas formuladas para eliminar suciedad, grasas y materia orgánica. Actúan reduciendo la tensión superficial del agua y facilitan el desprendimiento de los contaminantes adheridos a las superficies.
-      .row.justify-content-center.align-items-center.mb-5
-        .col-xl.mb-4.mb-lg-0
-          .caja-1.ajuste-5(data-aos="fade-right")
+      p.mb-4(data-aos="fade-left") Los #[b detergentes] son sustancias químicas formuladas para eliminar suciedad, grasas y materia orgánica. Actúan reduciendo la tensión superficial del agua y facilitan el desprendimiento de los contaminantes adheridos a las superficies.
+      .row.justify-content-center.align-items-center.mb-4
+        .col-xl.mb-4.mb-lg-0(data-aos="fade-right")
+          .caja-1.ajuste-5
             p Los #[b desinfectantes] son productos químicos capaces de destruir microorganismos patógenos cuando se aplican sobre superficies previamente limpias. Su selección depende del tipo de microorganismo que se desea controlar, la presencia de materia orgánica, el material de la superficie y las condiciones ambientales. Entre los desinfectantes más utilizados en avicultura se encuentran:
             ul.fa-ul.estilo___ul.mb-0
               li.mb-1
@@ -303,10 +303,10 @@
         .col-xl-auto.col-md-9(data-aos="fade-left")
           figure
             img(src='@/assets/curso/temas/t6/img22.png', alt='' style="width: 500px").m-auto
-      p.mb-5 La selección y utilización de estos productos debe ajustarse a las condiciones de aplicación y a las recomendaciones técnicas correspondientes. Todos los productos químicos deben almacenarse en lugares ventilados, protegidos de la humedad y del calor, conservar sus etiquetas originales y estar acompañados de la respectiva #[b Hoja de Datos de Seguridad (HDS).] Los detergentes pueden clasificarse de acuerdo con sus características y usos.
+      p.mb-4(data-aos="fade-left") La selección y utilización de estos productos debe ajustarse a las condiciones de aplicación y a las recomendaciones técnicas correspondientes. Todos los productos químicos deben almacenarse en lugares ventilados, protegidos de la humedad y del calor, conservar sus etiquetas originales y estar acompañados de la respectiva #[b Hoja de Datos de Seguridad (HDS).] Los detergentes pueden clasificarse de acuerdo con sus características y usos.
       .bg-1
         .px-5
-          .row.justify-content-center.mb-5
+          .row.justify-content-center.mb-4
             .col-xl-8
               .titulo-sexto.color-acento-contenido.mb-2(data-aos="fade-right")
                 h5 Tabla 11.
@@ -331,8 +331,8 @@
                       td.ajuste-border-tabla.texto-left.text-weight-bold Neutros
                       td.ajuste-border-tabla.texto-left Limpieza general.
                       td.texto-left Equipos delicados
-          p.mb-5 La elección del detergente debe considerar el tipo de residuo y la superficie que será intervenida. De igual manera, los principales desinfectantes presentan diferentes características y aplicaciones:
-          .row.justify-content-center.mb-5
+          p.mb-4(data-aos="fade-left") La elección del detergente debe considerar el tipo de residuo y la superficie que será intervenida. De igual manera, los principales desinfectantes presentan diferentes características y aplicaciones:
+          .row.justify-content-center.mb-4
             .col-xl-8
               .titulo-sexto.color-acento-contenido.mb-2(data-aos="fade-right")
                 h5 Tabla 12.
@@ -369,12 +369,12 @@
                       td.ajuste-border-tabla.texto-left.text-weight-bold Yodóforos
                       td.ajuste-border-tabla.texto-left Desinfección general
                       td.texto-left Equipos
-          p.mb-5 El uso de estos productos debe realizarse siguiendo las concentraciones, tiempos de contacto y condiciones establecidas por el fabricante.
-          .caja-2.color-1.mb-5(data-aos="zoom-in")
+          p.mb-4(data-aos="fade-right") El uso de estos productos debe realizarse siguiendo las concentraciones, tiempos de contacto y condiciones establecidas por el fabricante.
+          .caja-2.color-1.mb-4(data-aos="zoom-in")
             .row.align-items-center
               .col-xl-auto
                 figure
-                  img(src='@/assets/curso/temas/t6/img23.png', alt='' style="width: 500px").m-auto
+                  img(src='@/assets/curso/temas/t6/img23.png', alt='' style="width: 400px").m-auto
               .col-xl.caja-2_p
                 p La #[b Hoja de Datos de Seguridad (HDS)] reúne información fundamental para la manipulación segura de los productos químicos:
                 ul.fa-ul.estilo___ul.mb-3
@@ -410,23 +410,54 @@
       Separador
       #t_6_4.titulo-segundo.color-acento-contenido(data-aos="fade-right")
         h2 6.4 Métodos de dosificación
-      p La #[b dosificación] consiste en preparar correctamente las soluciones de detergentes y desinfectantes de acuerdo con las concentraciones establecidas por el fabricante. Una concentración inferior disminuye la eficacia del producto, mientras que una concentración excesiva incrementa los costos, favorece la corrosión de equipos y puede representar riesgos para la salud de las aves y del personal. Para realizar una dosificación adecuada, es necesario conocer las unidades de medida, utilizar recipientes graduados y efectuar los cálculos correspondientes. Las unidades de uso más frecuente son:
-      .caja-2.color-4.mb-5(data-aos="zoom-in")
+      .row.justify-content-center.align-items-center.mb-4
+        .col-xl.mb-4.mb-lg-0(data-aos="fade-right")
+          .caja-1.ajuste-5
+            La #[b dosificación] consiste en preparar correctamente las soluciones de detergentes y desinfectantes de acuerdo con las concentraciones establecidas por el fabricante. Una concentración inferior disminuye la eficacia del producto, mientras que una concentración excesiva incrementa los costos, favorece la corrosión de equipos y puede representar riesgos para la salud de las aves y del personal. Para realizar una dosificación adecuada, es necesario conocer las unidades de medida, utilizar recipientes graduados y efectuar los cálculos correspondientes. Las unidades de uso más frecuente son:
+            ul.fa-ul.estilo___ul.mb-0
+              li.mb-2
+                span.fa-li
+                  i.fas.fa-feather-alt
+                | Litros (L).
+              li.mb-2
+                span.fa-li
+                  i.fas.fa-feather-alt
+                | Mililitros (mL).
+              li.mb-2
+                span.fa-li
+                  i.fas.fa-feather-alt
+                | Kilogramos (kg).
+              li.mb-2
+                span.fa-li
+                  i.fas.fa-feather-alt
+                | Gramos (g).
+              li.mb-2
+                span.fa-li
+                  i.fas.fa-feather-alt
+                | Partes por millón (ppm).
+              li.mb-0
+                span.fa-li
+                  i.fas.fa-feather-alt
+                | Porcentajes (%).
+        .col-xl-auto.col-md-9(data-aos="fade-left")
+          figure
+            img(src='@/assets/curso/temas/t6/img24.jpg', alt='' style="width: 490px").m-auto
+      .caja-2.color-4.mb-4(data-aos="zoom-in")
         .row.align-items-center
           .col-xl-auto
             figure
-              img(src='@/assets/curso/temas/t6/img25.jpg', alt='' style="width: 500px").m-auto
+              img(src='@/assets/curso/temas/t6/img25.jpg', alt='' style="width: 400px").m-auto
           .col-xl.caja-2_p
             p El dominio de estas unidades permite preparar las soluciones de acuerdo con las cantidades requeridas.
             h5 Ejemplo práctico
             p Si un fabricante recomienda preparar una solución al #[b 2 %] para un volumen final de #[b 20 litros], se requiere calcular la cantidad de producto correspondiente:
-            .caja-8.mb-3(data-aos="fade-right")   
+            .caja-8.mb-3  
               h4.mb-0 20 L × 2 % = 0,4 L
             p.mb-0 Esta cantidad equivale a #[b 400 mL de producto]. Posteriormente, se adiciona agua hasta completar un volumen final de #[b 20 litros].
-      p.mb-5 El personal encargado de preparar soluciones químicas debe utilizar guantes, gafas, mascarilla y delantal impermeable, evitando el contacto directo con los productos y siguiendo las indicaciones de la Hoja de Datos de Seguridad. Las principales equivalencias empleadas para la preparación de soluciones son las siguientes:
+      p.mb-5(data-aos="fade-left") El personal encargado de preparar soluciones químicas debe utilizar guantes, gafas, mascarilla y delantal impermeable, evitando el contacto directo con los productos y siguiendo las indicaciones de la Hoja de Datos de Seguridad. Las principales equivalencias empleadas para la preparación de soluciones son las siguientes:
       .bg-1
         .px-5
-          .row.justify-content-center.mb-5
+          .row.justify-content-center.mb-4
             .col-xl-6
               .titulo-sexto.color-acento-contenido.mb-2(data-aos="fade-right")
                 h5 Tabla 13.
@@ -453,8 +484,8 @@
                     tr.ajuste-color-tabla
                       td.ajuste-border-tabla.texto-left.text-weight-bold 100 g
                       td.texto-left 0,1 kg
-          p.mb-5 Estas equivalencias facilitan la conversión entre unidades durante los procesos de dosificación. Los siguientes ejemplos permiten relacionar el volumen final de solución, la concentración requerida y la cantidad de producto necesaria:
-          .row.justify-content-center.mb-5
+          p.mb-4(data-aos="fade-left") Estas equivalencias facilitan la conversión entre unidades durante los procesos de dosificación. Los siguientes ejemplos permiten relacionar el volumen final de solución, la concentración requerida y la cantidad de producto necesaria:
+          .row.justify-content-center.mb-4
             .col-xl-8
               .titulo-sexto.color-acento-contenido.mb-2(data-aos="fade-right")
                 h5 Tabla 14.
@@ -483,7 +514,7 @@
                       td.ajuste-border-tabla.texto-left.text-weight-bold 100 L
                       td.ajuste-border-tabla.texto-left 0,5 %
                       td.texto-left 500 mL
-          .caja-3.mb-5.color-2(data-aos="zoom-in")
+          .caja-3.mb-4.color-2(data-aos="zoom-in")
             .row.align-items-center
               .col-xl.order-2.order-lg-1.caja-2_p
                 p La cantidad calculada debe ajustarse siempre a las instrucciones específicas del producto utilizado. Para la preparación de soluciones, se deben considerar las siguientes recomendaciones:
@@ -514,14 +545,14 @@
                     | Registrar la preparación.
               .col-xl-auto.order-1.order-lg-2
                 figure
-                  img(src='@/assets/curso/temas/t6/img26.jpg', alt='' style="width: 600px").m-auto
+                  img(src='@/assets/curso/temas/t6/img26.jpg', alt='' style="width: 400px").m-auto
       p.mb-5 Estas acciones reducen errores de dosificación, previenen reacciones peligrosas y fortalecen la trazabilidad del proceso.
       .titulo-tercer-nivel.mb-5(data-aos="fade-right")
         img.titulo-tercer-nivel__icon(src='@/assets/curso/temas/t4/img19.png')
         h3.titulo-tercer-nivel__text.mb-0.px-0.py-2 Recomendaciones técnicas
-      .row.justify-content-center.align-items-center.mb-5
-        .col-xl.mb-4.mb-lg-0
-          .caja-1.ajuste-5(data-aos="fade-right")
+      .row.justify-content-center.align-items-center.mb-4
+        .col-xl.mb-4.mb-lg-0(data-aos="fade-right")
+          .caja-1.ajuste-5
             p La limpieza y la desinfección requieren planificación, seguimiento y control permanente. Para fortalecer su aplicación, se recomienda:
             ul.fa-ul.estilo___ul.mb-0
               li.mb-2
@@ -555,17 +586,17 @@
         .col-xl-auto.col-md-9(data-aos="fade-left")
           figure
             img(src='@/assets/curso/temas/t6/img27.png', alt='' style="width: 500px").m-auto
-      p.mb-0 Estas recomendaciones contribuyen a mantener la eficacia de los procedimientos, reducir riesgos asociados con el uso de productos químicos y conservar la trazabilidad de las actividades desarrolladas.
+      p.mb-0(data-aos="fade-left") Estas recomendaciones contribuyen a mantener la eficacia de los procedimientos, reducir riesgos asociados con el uso de productos químicos y conservar la trazabilidad de las actividades desarrolladas.
       Separador
       #t_6_5.titulo-segundo.color-acento-contenido(data-aos="fade-right")
         h2 6.5 Normatividad aplicable
-      p.mb-5 La limpieza, la desinfección y el manejo de sustancias químicas deben articularse con las disposiciones aplicables al sector agropecuario, la bioseguridad, la gestión ambiental y la Seguridad y Salud en el Trabajo. A continuación, se relacionan los referentes incluidos en el contenido fuente.
-      .row.align-items-center.mb-5
+      p.mb-4 La limpieza, la desinfección y el manejo de sustancias químicas deben articularse con las disposiciones aplicables al sector agropecuario, la bioseguridad, la gestión ambiental y la Seguridad y Salud en el Trabajo. A continuación, se relacionan los referentes incluidos en el contenido fuente.
+      .row.align-items-center.mb-4
         .col-xl-auto(data-aos="fade-right")
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t6/img28.png", alt="" style="width: 400px").m-auto
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+        .col-xl(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Decreto 1071 de 2015").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Sector agropecuario.
             .row(titulo="Decreto 1072 de 2015").ajuste-cajaAcordion.ajuste-vineta
@@ -578,15 +609,15 @@
               p.mb-3 Protocolos de limpieza, desinfección y bioseguridad.
             .row(titulo="Sistema Globalmente Armonizado (SGA) adoptado en Colombia").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Clasificación, etiquetado y comunicación de peligros de productos químicos mediante Hojas de Datos de Seguridad.
-      p.mb-5 La aplicación articulada de estos referentes fortalece el manejo sanitario de las instalaciones y el uso seguro de las sustancias químicas empleadas durante los procedimientos.
+      p.mb-4 La aplicación articulada de estos referentes fortalece el manejo sanitario de las instalaciones y el uso seguro de las sustancias químicas empleadas durante los procedimientos.
       .row.justify-content-center.align-items-center.mb-0
-        .col-xl.mb-4.mb-lg-0
-          .caja-5.color-3(data-aos="fade-right")
+        .col-xl.mb-4.mb-lg-0(data-aos="fade-right")
+          .caja-5.color-3
             p.mb-0 La limpieza y la desinfección constituyen procesos inseparables dentro del programa de bioseguridad de las empresas avícolas. Su correcta planificación, ejecución y seguimiento permiten reducir la carga microbiana, prevenir la introducción y propagación de enfermedades y garantizar condiciones adecuadas para la producción de carne y huevo inocuos.
         .col-xl-auto.col-md-9.mb-4.mb-lg-0(data-aos="zoom-in")
           figure
             img(src='@/assets/curso/temas/t6/img29.jpg', alt='' style="width: 400px").m-auto
-        .col-xl-3
+        .col-xl-3(data-aos="fade-left")
           p.mb-0 La selección adecuada de detergentes y desinfectantes, el cumplimiento de los protocolos, la dosificación correcta y la capacitación permanente del personal fortalecen la eficiencia del sistema sanitario y contribuyen al cumplimiento de las #[b Buenas Prácticas Avícolas (BPA)] y de la normativa vigente.
 
 </template>

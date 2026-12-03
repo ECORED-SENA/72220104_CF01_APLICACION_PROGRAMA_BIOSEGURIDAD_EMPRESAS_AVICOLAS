@@ -2,14 +2,14 @@
   .curso-main-container.pb-3
     BannerInterno
     .container.tarjeta.tarjeta--blanca.p-4.p-md-5.mb-5
-      .titulo-principal.color-acento-contenido
+      .titulo-principal.color-acento-contenido(data-aos="flip-up")
         .titulo-principal__numero
           span 5
         h1 Equipos, herramientas e insumos
       .caja-1(data-aos="zoom-in").mb-3
         p.mb-0 Los equipos, herramientas e insumos constituyen elementos esenciales para el funcionamiento eficiente de una empresa avícola y para la implementación del programa de bioseguridad. Su adecuada selección, instalación, operación, mantenimiento y control garantizan el bienestar de las aves, optimizan los procesos productivos y disminuyen el riesgo de transmisión de enfermedades.
       .row.justify-content-center.align-items-center.mb-0
-        .col-xl.mb-4.mb-lg-0
+        .col-xl.mb-4.mb-lg-0(data-aos="fade-right")
           .row.align-items-center.mb-3
             .col-xl-auto
               figure
@@ -34,9 +34,9 @@
             img(src='@/assets/curso/temas/t5/img3.png', alt='' style="width: 500px").m-auto
       .bg-1
         .px-5
-          .row.justify-content-center.mb-5
-            .col-xl-8
-              .titulo-sexto.color-acento-contenido.mb-2(data-aos="fade-right")
+          .row.justify-content-center.mb-4
+            .col-xl-8(data-aos="fade-right")
+              .titulo-sexto.color-acento-contenido.mb-2
                 h5 Tabla 5.
                 span Equipos avícolas, funciones y frecuencia de revisión
               .tabla-a(data-aos="zoom-in")
@@ -83,9 +83,9 @@
                       td.ajuste-border-tabla.texto-left.text-weight-bold Generador eléctrico
                       td.ajuste-border-tabla.texto-left Respaldo energético.
                       td.texto-left Mensual
-          .caja-3.mb-5.color-2(data-aos="zoom-in")
+          .caja-3.mb-4.color-2
             .row.align-items-center
-              .col-xl.order-2.order-lg-1.caja-2_p
+              .col-xl.order-2.order-lg-1.caja-2_p(data-aos="zoom-in")
                 p La revisión periódica de estos equipos permite identificar fallas oportunamente y reducir interrupciones que puedan afectar las condiciones productivas o sanitarias. También es necesario establecer un control sobre las herramientas de uso frecuente. A continuación, se relacionan algunas de ellas con su función principal:
                 ul.fa-ul.estilo___ul.mb-0
                   li.mb-0
@@ -120,19 +120,19 @@
                     span.fa-li
                       i.fas.fa-feather-alt
                     | #[b Recipientes graduados:] dosificación de productos.
-              .col-xl-auto.order-1.order-lg-2
+              .col-xl-auto.order-1.order-lg-2(data-aos="zoom-in")
                 figure
-                  img(src='@/assets/curso/temas/t5/img4.jpg', alt='' style="width: 600px").m-auto
+                  img(src='@/assets/curso/temas/t5/img4.jpg', alt='' style="width: 400px").m-auto
           p.mb-0 La asignación adecuada de cada herramienta y su correcta higienización contribuyen a evitar su uso inadecuado y la contaminación cruzada entre áreas.
       Separador
       #t_5_2.titulo-segundo.color-acento-contenido(data-aos="fade-right")
         h2 5.2 Fichas técnicas
-      .row.justify-content-center.align-items-center.mb-5
+      .row.justify-content-center.align-items-center.mb-4
         .col-xl-auto.col-md-9.mb-4.mb-lg-0(data-aos="fade-right")
           figure
             img(src='@/assets/curso/temas/t5/img5.png', alt='' style="width: 500px").m-auto
-        .col-xl
-          .caja-1.color-3.ajuste-2(data-aos="fade-left")
+        .col-xl(data-aos="fade-left")
+          .caja-1.color-3.ajuste-2
             p Las #[b fichas técnicas] son documentos elaborados por el fabricante que contienen información detallada sobre las características, especificaciones y condiciones de operación de los equipos, herramientas e insumos utilizados en la empresa avícola. Constituyen una fuente de consulta obligatoria para garantizar el uso seguro y eficiente de cada elemento. Las fichas técnicas incluyen información relacionada con:
             ul.fa-ul.estilo___ul.mb-0
               li.mb-2
@@ -175,7 +175,7 @@
                 span.fa-li
                   i.fas.fa-feather-alt
                 | Almacenamiento.
-      p.mb-5 Cuando se trata de productos químicos, también incorporan recomendaciones sobre compatibilidad, diluciones, condiciones de conservación y restricciones de uso. Es responsabilidad del administrador de la granja conservar las fichas técnicas actualizadas y disponibles para consulta del personal encargado de la operación y el mantenimiento. A continuación, se presentan los principales datos que puede contener una ficha técnica.
+      p.mb-4 Cuando se trata de productos químicos, también incorporan recomendaciones sobre compatibilidad, diluciones, condiciones de conservación y restricciones de uso. Es responsabilidad del administrador de la granja conservar las fichas técnicas actualizadas y disponibles para consulta del personal encargado de la operación y el mantenimiento. A continuación, se presentan los principales datos que puede contener una ficha técnica.
       .bg-1
         .px-5
           .row.justify-content-center.mb-5
@@ -217,11 +217,11 @@
                     tr.ajuste-color-tabla
                       td.ajuste-border-tabla.texto-left.text-weight-bold Recomendaciones
                       td.texto-left Condiciones especiales de uso.
-          .caja-2.color-4.mb-5(data-aos="zoom-in")
+          .caja-2.color-4.mb-4(data-aos="zoom-in")
             .row.align-items-center
               .col-xl-auto
                 figure
-                  img(src='@/assets/curso/temas/t5/img6.jpg', alt='' style="width: 500px").m-auto
+                  img(src='@/assets/curso/temas/t5/img6.jpg', alt='' style="width: 400px").m-auto
               .col-xl.caja-2_p
                 p Esta información permite utilizar cada equipo conforme a sus características y facilita la programación de las actividades de mantenimiento. Asimismo, las fichas técnicas aportan beneficios relacionados con la operación, la seguridad y la trazabilidad:
                 ul.fa-ul.estilo___ul.mb-0
@@ -245,22 +245,22 @@
                     span.fa-li
                       i.fas.fa-feather-alt
                     |   #[b Favorecen la trazabilidad:] documentan especificaciones.
-      p.mb-0 La consulta permanente de estos documentos fortalece el manejo técnico de los equipos y contribuye al cumplimiento de los procedimientos establecidos por la empresa.
+      p.mb-0(data-aos="fade-right") La consulta permanente de estos documentos fortalece el manejo técnico de los equipos y contribuye al cumplimiento de los procedimientos establecidos por la empresa.
       Separador
-      #t_5_3.titulo-segundo.color-acento-contenido(data-aos="fade-right")
+      #t_5_3.titulo-segundo.color-acento-contenido
         h2 5.3 Mantenimiento y calibración
-      .row.justify-content-center.align-items-center.mb-5
-        .col-xl.mb-4.mb-lg-0
-          .caja-5(data-aos="fade-right")
+      .row.justify-content-center.align-items-center.mb-4
+        .col-xl.mb-4.mb-lg-0(data-aos="fade-right")
+          .caja-5
             p.mb-0 El #[b mantenimiento] comprende el conjunto de actividades destinadas a conservar los equipos en condiciones óptimas de funcionamiento y prevenir fallas que puedan afectar la producción o comprometer la bioseguridad de la explotación. El mantenimiento preventivo incluye inspecciones periódicas, limpieza, lubricación, ajuste de piezas, reemplazo de componentes desgastados y verificación del funcionamiento general.
         .col-xl-auto.col-md-9.mb-4.mb-lg-0(data-aos="zoom-in")
           figure
             img(src='@/assets/curso/temas/t5/img7.jpg', alt='' style="width: 300px").m-auto
-        .col-xl
+        .col-xl(data-aos="fade-left")
           p.mb-0 El mantenimiento correctivo se realiza cuando ocurre una avería que impide el funcionamiento normal del equipo. El mantenimiento predictivo permite detectar signos de desgaste o fallas antes de que se produzca una avería, mientras que el mantenimiento autónomo corresponde a las inspecciones básicas realizadas directamente por el operario. A continuación, se relacionan los principales tipos de mantenimiento con su objetivo y frecuencia.
       .bg-2
         .px-5
-          .row.justify-content-center.mb-5
+          .row.justify-content-center.mb-4
             .col-xl-8
               .titulo-sexto.color-acento-contenido.mb-2(data-aos="fade-right")
                 h5 Tabla 7.
@@ -289,7 +289,7 @@
                       td.ajuste-border-tabla.texto-left.text-weight-bold Autónomo
                       td.ajuste-border-tabla.texto-left Realizar inspecciones básicas por parte del operario.
                       td.texto-left Diaria
-          .row.justify-content-center.align-items-center.mb-5
+          .row.justify-content-center.align-items-center.mb-4
             .col-xl
               .caja-1.color-2(data-aos="fade-right").mb-3
                 p.mb-0 La combinación de estos tipos de mantenimiento permite reducir fallas, prolongar la vida útil de los equipos y conservar condiciones adecuadas de operación. Por su parte, la calibración consiste en comparar el funcionamiento de un equipo de medición con un patrón de referencia para garantizar la exactitud de los resultados obtenidos.
@@ -299,7 +299,7 @@
                 img(src='@/assets/curso/temas/t5/img8.jpg', alt='' style="width: 500px").m-auto
       .bg-2
         .px-5
-          .row.justify-content-center.mb-5
+          .row.justify-content-center.mb-4
             .col-xl-8
               .titulo-sexto.color-acento-contenido.mb-2(data-aos="fade-right")
                 h5 Tabla 8.
@@ -336,7 +336,7 @@
             .row.align-items-center
               .col-xl-auto
                 figure
-                  img(src='@/assets/curso/temas/t5/img9.png', alt='' style="width: 500px").m-auto
+                  img(src='@/assets/curso/temas/t5/img9.png', alt='' style="width: 400px").m-auto
               .col-xl.caja-2_p
                 p La programación de mantenimiento y calibración debe registrarse en un cronograma que incluya:
                 ul.fa-ul.estilo___ul.mb-3
@@ -364,9 +364,9 @@
       Separador
       #t_5_4.titulo-segundo.color-acento-contenido(data-aos="fade-right")
         h2 5.4 Manual del fabricante
-      .row.justify-content-center.align-items-center.mb-5
-        .col-xl.mb-4.mb-lg-0
-          .caja-1.ajuste-2(data-aos="fade-right")
+      .row.justify-content-center.align-items-center.mb-4
+        .col-xl.mb-4.mb-lg-0(data-aos="fade-right")
+          .caja-1.ajuste-2
             p El #[b manual del fabricante] es el documento oficial que acompaña a cada equipo y contiene las instrucciones necesarias para su instalación, operación, mantenimiento y reparación. Su consulta es indispensable antes de poner en funcionamiento cualquier equipo nuevo o cuando se presenten fallas durante la operación. El manual incluye información relacionada con:
             ul.fa-ul.estilo___ul.mb-0
               li.mb-2
@@ -396,7 +396,7 @@
               li.mb-2
                 span.fa-li
                   i.fas.fa-feather-alt
-                | Advertencias de seguridad
+                | Advertencias de seguridad.
               li.mb-0
                 span.fa-li
                   i.fas.fa-feather-alt
@@ -404,10 +404,10 @@
         .col-xl-auto.col-md-9(data-aos="fade-left")
           figure
             img(src='@/assets/curso/temas/t5/img10.png', alt='' style="width: 500px").m-auto
-      p.mb-5 Todo el personal responsable de operar equipos debe recibir capacitación sobre el contenido del manual y aplicar estrictamente las recomendaciones del fabricante para evitar accidentes, daños en los equipos o afectaciones al proceso productivo. A continuación, se relacionan los principales contenidos del manual del fabricante y la finalidad de cada uno:
+      p.mb-4(data-aos="fade-left") Todo el personal responsable de operar equipos debe recibir capacitación sobre el contenido del manual y aplicar estrictamente las recomendaciones del fabricante para evitar accidentes, daños en los equipos o afectaciones al proceso productivo. A continuación, se relacionan los principales contenidos del manual del fabricante y la finalidad de cada uno:
       .bg-2
         .px-5
-          .row.justify-content-center.mb-5
+          .row.justify-content-center.mb-4
             .col-xl-6
               .titulo-sexto.color-acento-contenido.mb-2(data-aos="fade-right")
                 h5 Tabla 9.
@@ -440,10 +440,10 @@
                     tr.ajuste-color-tabla
                       td.ajuste-border-tabla.texto-left.text-weight-bold Garantía
                       td.texto-left Establecer las condiciones del fabricante.
-          p.mb-5 La aplicación de estas orientaciones permite conservar los equipos dentro de las condiciones definidas para su funcionamiento. Además, el manejo diario de los equipos debe apoyarse en prácticas que integren limpieza, operación segura, almacenamiento y registro.
+          p.mb-4(data-aos="fade-left") La aplicación de estas orientaciones permite conservar los equipos dentro de las condiciones definidas para su funcionamiento. Además, el manejo diario de los equipos debe apoyarse en prácticas que integren limpieza, operación segura, almacenamiento y registro.
           .bg-carrusel
             .px-5
-              .row.align-items-center.mb-5
+              .row.align-items-center.mb-4
                 .col-xl-4(data-aos="fade-right")
                   figure.d-none.d-xl-block
                     img(src='@/assets/curso/temas/t5/img11.png', alt='' style="max-width: 400px").m-auto
@@ -485,13 +485,13 @@
                           img(src='@/assets/curso/temas/t5/img17.png').m-auto
                       h4.mb-3.estilo-text Registro
                       p.mb-0.text-center Documentar todas las intervenciones realizadas.
-      p.mb-5 El cumplimiento de estas prácticas contribuye a conservar la funcionalidad de los equipos y a disminuir riesgos asociados con fallas, contaminación o uso inadecuado.
+      p.mb-5(data-aos="fade-right") El cumplimiento de estas prácticas contribuye a conservar la funcionalidad de los equipos y a disminuir riesgos asociados con fallas, contaminación o uso inadecuado.
       .titulo-tercer-nivel.mb-5(data-aos="fade-right")
         img.titulo-tercer-nivel__icon(src='@/assets/curso/temas/t4/img19.png')
         h3.titulo-tercer-nivel__text.mb-0.px-0.py-2 Recomendaciones técnicas
-      .row.justify-content-center.align-items-center.mb-5
-        .col-xl.mb-4.mb-lg-0
-          .caja-1.color-2(data-aos="fade-right")
+      .row.justify-content-center.align-items-center.mb-4
+        .col-xl.mb-4.mb-lg-0(data-aos="fade-right")
+          .caja-1.color-2
             p La gestión de equipos, herramientas e insumos debe complementarse con acciones permanentes de control y seguimiento. Para ello, se recomienda:
             ul.fa-ul.estilo___ul.mb-0
               li.mb-1
@@ -525,17 +525,17 @@
         .col-xl-auto.col-md-9(data-aos="fade-left")
           figure
             img(src='@/assets/curso/temas/t5/img18.jpg', alt='' style="width: 500px").m-auto
-      p.mb-0 Estas recomendaciones permiten fortalecer el control operativo, prevenir fallas y mantener condiciones adecuadas de higiene, seguridad y funcionamiento.
+      p.mb-0(data-aos="fade-right") Estas recomendaciones permiten fortalecer el control operativo, prevenir fallas y mantener condiciones adecuadas de higiene, seguridad y funcionamiento.
       Separador
       #t_5_5.titulo-segundo.color-acento-contenido(data-aos="fade-right")
         h2 5.5 Normatividad aplicable
-      p.mb-5 El manejo, mantenimiento y control de equipos e infraestructura debe articularse con las disposiciones aplicables al sector agropecuario, la bioseguridad, la gestión ambiental y la Seguridad y Salud en el Trabajo. A continuación, se relacionan los referentes normativos incluidos en el contenido fuente:
-      .row.align-items-center.mb-5
+      p.mb-5(data-aos="fade-right") El manejo, mantenimiento y control de equipos e infraestructura debe articularse con las disposiciones aplicables al sector agropecuario, la bioseguridad, la gestión ambiental y la Seguridad y Salud en el Trabajo. A continuación, se relacionan los referentes normativos incluidos en el contenido fuente:
+      .row.align-items-center.mb-4
         .col-xl-auto(data-aos="fade-right")
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t5/img19.png", alt="" style="width: 400px").m-auto
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+        .col-xl(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Decreto 1071 de 2015").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Disposiciones para el sector agropecuario y la producción pecuaria.
             .row(titulo="Decreto 1072 de 2015").ajuste-cajaAcordion.ajuste-vineta
@@ -546,7 +546,7 @@
               p.mb-3 Gestión ambiental y manejo de residuos derivados del mantenimiento.
             .row(titulo="Lineamientos técnicos del ICA sobre buenas prácticas avícolas").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Manejo, mantenimiento y verificación de equipos e infraestructura.
-      p.mb-0 La aplicación articulada de estos referentes permite integrar el funcionamiento de los equipos con los requisitos sanitarios, ambientales y de seguridad establecidos para la producción avícola.
+      p.mb-0(data-aos="fade-right") La aplicación articulada de estos referentes permite integrar el funcionamiento de los equipos con los requisitos sanitarios, ambientales y de seguridad establecidos para la producción avícola.
 
 </template>
 

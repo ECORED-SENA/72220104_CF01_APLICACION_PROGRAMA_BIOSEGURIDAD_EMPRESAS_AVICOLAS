@@ -2,15 +2,15 @@
   .curso-main-container.pb-3
     BannerInterno
     .container.tarjeta.tarjeta--blanca.p-4.p-md-5.mb-5
-      .titulo-principal.color-acento-contenido
+      .titulo-principal.color-acento-contenido(data-aos="flip-up")
         .titulo-principal__numero
           span 1
         h1 Bioseguridad en explotaciones avícolas
-      p La avicultura es una de las actividades pecuarias de mayor importancia económica y social en Colombia y en el mundo, debido a su aporte a la producción de carne de pollo y huevo, alimentos esenciales para la seguridad alimentaria de la población. Sin embargo, la alta concentración de aves en sistemas de producción intensiva incrementa el riesgo de aparición y propagación de enfermedades infecciosas, las cuales pueden afectar la productividad, el bienestar animal, la salud pública y el comercio nacional e internacional. Por esta razón, la implementación de programas de bioseguridad constituye una herramienta fundamental para prevenir el ingreso y la diseminación de agentes patógenos en las explotaciones avícolas.
-      p La #[b bioseguridad] comprende un conjunto de medidas preventivas, procedimientos técnicos, normas sanitarias y buenas prácticas de manejo orientadas a minimizar los riesgos biológicos, físicos y químicos que pueden comprometer la salud de las aves. Estas medidas deben implementarse de manera integral, permanente y sistemática e involucrar la infraestructura, el personal, los equipos, los vehículos, los insumos, el agua, el alimento, el manejo de residuos y la vigilancia epidemiológica.
+      p(data-aos="fade-left") La avicultura es una de las actividades pecuarias de mayor importancia económica y social en Colombia y en el mundo, debido a su aporte a la producción de carne de pollo y huevo, alimentos esenciales para la seguridad alimentaria de la población. Sin embargo, la alta concentración de aves en sistemas de producción intensiva incrementa el riesgo de aparición y propagación de enfermedades infecciosas, las cuales pueden afectar la productividad, el bienestar animal, la salud pública y el comercio nacional e internacional. Por esta razón, la implementación de programas de bioseguridad constituye una herramienta fundamental para prevenir el ingreso y la diseminación de agentes patógenos en las explotaciones avícolas.
+      p(data-aos="fade-right") La #[b bioseguridad] comprende un conjunto de medidas preventivas, procedimientos técnicos, normas sanitarias y buenas prácticas de manejo orientadas a minimizar los riesgos biológicos, físicos y químicos que pueden comprometer la salud de las aves. Estas medidas deben implementarse de manera integral, permanente y sistemática e involucrar la infraestructura, el personal, los equipos, los vehículos, los insumos, el agua, el alimento, el manejo de residuos y la vigilancia epidemiológica.
       .row.justify-content-center.align-items-center.mb-3
-        .col-xl.mb-4.mb-lg-0
-          .caja-2(data-aos="zoom-in").mb-3
+        .col-xl.mb-4.mb-lg-0(data-aos="fade-right")
+          .caja-2.mb-3
             .row.align-items-center
               .col-xl-auto
                 figure
@@ -21,17 +21,17 @@
         .col-xl-auto.col-md-9(data-aos="fade-left")
           figure
             img(src='@/assets/curso/temas/t1/img2.png', alt='' style="width: 250px").m-auto
-      p.mb-0 De igual manera, la bioseguridad se articula con la legislación ambiental y con el Sistema de Gestión de Seguridad y Salud en el Trabajo (SG-SST), con el propósito de garantizar condiciones seguras para los trabajadores y una adecuada protección del medio ambiente.   
+      p.mb-0(data-aos="fade-left") De igual manera, la bioseguridad se articula con la legislación ambiental y con el Sistema de Gestión de Seguridad y Salud en el Trabajo (SG-SST), con el propósito de garantizar condiciones seguras para los trabajadores y una adecuada protección del medio ambiente.   
       Separador
-      #t_1_1.titulo-segundo.color-acento-contenido(data-aos="fade-right")
+      #t_1_1.titulo-segundo.color-acento-contenido
         h2 1.1 Concepto
-      p.mb-5 La bioseguridad en explotaciones avícolas se define como #[b el conjunto de normas, medidas preventivas, procedimientos técnicos y prácticas de manejo] implementadas para evitar el ingreso, establecimiento y propagación de agentes biológicos, químicos y físicos capaces de afectar la salud de las aves, la salud humana, el ambiente y la productividad de la empresa avícola. Estas medidas constituyen la principal estrategia para reducir el riesgo sanitario dentro de las granjas y asegurar la continuidad de la producción.
-      .caja-2.color-1.mb-5(data-aos="zoom-in")
+      p.mb-4(data-aos="fade-left") La bioseguridad en explotaciones avícolas se define como #[b el conjunto de normas, medidas preventivas, procedimientos técnicos y prácticas de manejo] implementadas para evitar el ingreso, establecimiento y propagación de agentes biológicos, químicos y físicos capaces de afectar la salud de las aves, la salud humana, el ambiente y la productividad de la empresa avícola. Estas medidas constituyen la principal estrategia para reducir el riesgo sanitario dentro de las granjas y asegurar la continuidad de la producción.
+      .caja-2.color-1.mb-4
         .row.align-items-center
-          .col-xl-auto
+          .col-xl-auto(data-aos="fade-right")
             figure
               img(src='@/assets/curso/temas/t1/img3.png', alt='' style="width: 500px").m-auto
-          .col-xl.caja-2_p
+          .col-xl.caja-2_p(data-aos="fade-left")
             p La bioseguridad no corresponde únicamente a la aplicación de desinfectantes o al uso de elementos de protección personal. Es un #[b sistema integral de gestión] que involucra:
             ul.fa-ul.estilo___ul.mb-0
               li.mb-0
@@ -66,10 +66,10 @@
                 span.fa-li
                   i.fas.fa-feather-alt
                 | Mantenimiento de registros que permitan garantizar la trazabilidad de las actividades desarrolladas en la explotación.
-      p.mb-5 Estos componentes deben integrarse de acuerdo con las características particulares de cada sistema productivo. La implementación de un programa de bioseguridad debe adaptarse a las características de cada empresa avícola, considerando el tipo de producción, el tamaño de la explotación, las condiciones ambientales, los riesgos epidemiológicos de la región y los lineamientos establecidos por la autoridad sanitaria competente. A continuación, se presentan los conceptos fundamentales asociados con la bioseguridad y su correspondiente definición.
-      .bg-slider.mb-5
-        .px-5
-          .ajuste-slider(data-aos="zoom-in")
+      p.mb-4(data-aos="fade-right") Estos componentes deben integrarse de acuerdo con las características particulares de cada sistema productivo. La implementación de un programa de bioseguridad debe adaptarse a las características de cada empresa avícola, considerando el tipo de producción, el tamaño de la explotación, las condiciones ambientales, los riesgos epidemiológicos de la región y los lineamientos establecidos por la autoridad sanitaria competente. A continuación, se presentan los conceptos fundamentales asociados con la bioseguridad y su correspondiente definición.
+      .bg-slider.mb-4
+        .p-5
+          .ajuste-slider
             SlyderA(tipo="b")
               .row.justify-content-center.align-items-center
                 .col-xl-6.mb-4
@@ -113,16 +113,16 @@
                 .col-xl-6
                   figure
                     img(src='@/assets/curso/temas/t1/img9.png', alt='' style="max-width: 500px").m-auto
-      p.mb-0 Estos conceptos permiten comprender que la bioseguridad integra diferentes medidas de prevención y control, cuyo funcionamiento articulado contribuye a disminuir los riesgos sanitarios presentes en una explotación avícola.
+      p.mb-0(data-aos="fade-left") Estos conceptos permiten comprender que la bioseguridad integra diferentes medidas de prevención y control, cuyo funcionamiento articulado contribuye a disminuir los riesgos sanitarios presentes en una explotación avícola.
       Separador
-      #t_1_2.titulo-segundo.color-acento-contenido(data-aos="fade-right")
+      .titulo-segundo.color-acento-contenido
         h2 1.2 Objetivos
-      .caja-2.mb-5(data-aos="zoom-in")
-        .row.align-items-center
+      .caja-2.mb-4
+        .row.align-items-center(data-aos="fade-right")
           .col-xl-auto
             figure
-              img(src='@/assets/curso/temas/t1/img10.jpg', alt='' style="width: 600px").m-auto
-          .col-xl.caja-2_p
+              img(src='@/assets/curso/temas/t1/img10.jpg', alt='' style="width: 500px").m-auto
+          .col-xl.caja-2_p(data-aos="fade-left")
             p El objetivo principal de la bioseguridad es #[b prevenir la introducción y la diseminación de enfermedades infecciosas] dentro de las explotaciones avícolas mediante la implementación de procedimientos técnicos y administrativos que reduzcan los factores de riesgo y aseguren la producción de alimentos inocuos. De manera específica, la bioseguridad busca:
             ul.fa-ul.estilo___ul.mb-0
               li.mb-0
@@ -153,14 +153,15 @@
                 span.fa-li
                   i.fas.fa-feather-alt
                 | Garantizar el cumplimiento de la normatividad vigente.
-      p.mb-5 En conjunto, estos propósitos fortalecen la gestión sanitaria y productiva de la explotación avícola. Asimismo, la bioseguridad contribuye a fortalecer la competitividad del sector avícola, facilitar la comercialización de productos, favorecer el acceso a mercados nacionales e internacionales y promover sistemas de producción sostenibles que reduzcan el impacto ambiental de la actividad pecuaria. A continuación, se relacionan los principales objetivos del programa de bioseguridad con los beneficios esperados de su implementación.
+                #t_1_2
+      p.mb-4(data-aos="fade-left") En conjunto, estos propósitos fortalecen la gestión sanitaria y productiva de la explotación avícola. Asimismo, la bioseguridad contribuye a fortalecer la competitividad del sector avícola, facilitar la comercialización de productos, favorecer el acceso a mercados nacionales e internacionales y promover sistemas de producción sostenibles que reduzcan el impacto ambiental de la actividad pecuaria. A continuación, se relacionan los principales objetivos del programa de bioseguridad con los beneficios esperados de su implementación.
       .bg-carrusel
-        .px-5
-          .row.align-items-center.mb-5
-            .col-xl-4(data-aos="fade-right")
+        .px-5.pt-5
+          .row.align-items-center.mb-4
+            .col-xl-4
               figure.d-none.d-xl-block
                 img(src='@/assets/curso/temas/t1/img11.png', alt='' style="max-width: 400px").m-auto
-            .col-xl-8(data-aos="fade-left")
+            .col-xl-8
               SlyderF(columnas="col-lg-6 col-xl-6")
                 .tarjeta.color-acento-botones.p-4
                   .row.justify-content-center.mb-3
@@ -198,14 +199,14 @@
                       img(src='@/assets/curso/temas/t1/img17.svg' style="max-width: 90px").m-auto
                   h4.mb-3.estilo-text Cumplir la normatividad
                   p.mb-0.text-center Obtención y mantenimiento de certificaciones sanitarias.
-      p.mb-0 El cumplimiento articulado de estos objetivos permite que la bioseguridad trascienda el control sanitario y se constituya en un componente relacionado con la productividad, la inocuidad, la protección de los trabajadores y la sostenibilidad de la empresa avícola.
+          p.mb-0(data-aos="fade-left") El cumplimiento articulado de estos objetivos permite que la bioseguridad trascienda el control sanitario y se constituya en un componente relacionado con la productividad, la inocuidad, la protección de los trabajadores y la sostenibilidad de la empresa avícola.
       Separador
-      #t_1_3.titulo-segundo.color-acento-contenido(data-aos="fade-right")
+      .titulo-segundo.color-acento-contenido
         h2 1.3 Principios
-      p.mb-5 Los programas de bioseguridad se fundamentan en #[b principios preventivos] que orientan las actividades desarrolladas dentro de la empresa avícola. Su aplicación conjunta permite establecer barreras frente al ingreso de agentes patógenos, limitar su propagación y mantener un seguimiento permanente de las condiciones sanitarias de la explotación.
-      .bg-slider.mb-5
-        .px-5
-          .ajuste-slider(data-aos="zoom-in")
+      p.mb-4(data-aos="fade-left") Los programas de bioseguridad se fundamentan en #[b principios preventivos] que orientan las actividades desarrolladas dentro de la empresa avícola. Su aplicación conjunta permite establecer barreras frente al ingreso de agentes patógenos, limitar su propagación y mantener un seguimiento permanente de las condiciones sanitarias de la explotación.
+      .bg-slider.mb-4
+        .p-5
+          .ajuste-slider
             SlyderA(tipo="b")
               .row.justify-content-center.align-items-center
                 .col-xl-6.mb-4
@@ -249,16 +250,17 @@
                 .col-xl-6
                   figure
                     img(src='@/assets/curso/temas/t1/img23.png', alt='' style="max-width: 500px").m-auto
-      p.mb-0 Estos principios deben funcionar de manera articulada. La efectividad del programa depende de que las medidas preventivas, de higiene, vigilancia, capacitación y registro se mantengan de forma permanente y respondan a las condiciones particulares de la explotación.
+      p.mb-0(data-aos="fade-left") Estos principios deben funcionar de manera articulada. La efectividad del programa depende de que las medidas preventivas, de higiene, vigilancia, capacitación y registro se mantengan de forma permanente y respondan a las condiciones particulares de la explotación.
+      #t_1_3
       Separador
-      #t_1_4.titulo-segundo.color-acento-contenido(data-aos="fade-right")
+      .titulo-segundo.color-acento-contenido
         h2 1.4 Procedimientos
-      .row.justify-content-center.align-items-center.mb-5
+      .row.justify-content-center.align-items-center.mb-3
         .col-xl-auto.col-md-9.mb-4.mb-lg-0(data-aos="fade-right")
           figure
-            img(src='@/assets/curso/temas/t1/img24.png', alt='' style="width: 500px").m-auto
-        .col-xl
-          .caja-1(data-aos="fade-left")
+            img(src='@/assets/curso/temas/t1/img24.png', alt='' style="width: 400px").m-auto
+        .col-xl(data-aos="fade-left")
+          .caja-1
             p Los procedimientos de bioseguridad deben desarrollarse de manera #[b organizada, documentada y permanente]. Antes del ingreso a la explotación, toda persona debe cumplir el protocolo establecido por la empresa, el cual incluye:
             ul.fa-ul.estilo___ul.mb-0
               li.mb-0
@@ -285,12 +287,12 @@
                 span.fa-li
                   i.fas.fa-feather-alt
                 | Desinfección mediante pediluvios.
-      p El cumplimiento de estas acciones permite fortalecer las barreras sanitarias desde el ingreso a la explotación.
-      p.mb-5 Los vehículos autorizados deben ingresar únicamente por las áreas establecidas y pasar previamente por los sistemas de desinfección correspondientes. Asimismo, los equipos, las herramientas y los insumos deben limpiarse y desinfectarse antes de ingresar a las instalaciones.
-      .caja-3.mb-5(data-aos="zoom-in")
+      p(data-aos="fade-left") El cumplimiento de estas acciones permite fortalecer las barreras sanitarias desde el ingreso a la explotación.
+      p.mb-4(data-aos="fade-left") Los vehículos autorizados deben ingresar únicamente por las áreas establecidas y pasar previamente por los sistemas de desinfección correspondientes. Asimismo, los equipos, las herramientas y los insumos deben limpiarse y desinfectarse antes de ingresar a las instalaciones.
+      .caja-3.mb-4
         .row.align-items-center
-          .col-xl.order-2.order-lg-1.caja-2_p
-            p Dentro de los galpones se debe restringir el tránsito innecesario de personas, mantener el uso permanente de elementos de protección personal y cumplir estrictamente los protocolos de limpieza y desinfección establecidos mediante las #[b Prácticas Operativas Estandarizadas Sanitarias (POES)]. El programa de bioseguridad debe incluir procedimientos relacionados con:
+          .col-xl.order-2.order-lg-1.caja-2_p(data-aos="fade-right")
+            p() Dentro de los galpones se debe restringir el tránsito innecesario de personas, mantener el uso permanente de elementos de protección personal y cumplir estrictamente los protocolos de limpieza y desinfección establecidos mediante los #[b procedimientos operativos estandarizados sanitarios (POES)]. El programa de bioseguridad debe incluir procedimientos relacionados con:
             ul.fa-ul.estilo___ul.mb-0
               li.mb-0
                 span.fa-li
@@ -320,18 +322,19 @@
                 span.fa-li
                   i.fas.fa-feather-alt
                 | Vigilancia epidemiológica.
-          .col-xl-auto.order-1.order-lg-2
+          .col-xl-auto.order-1.order-lg-2(data-aos="fade-left")
             figure
-              img(src='@/assets/curso/temas/t1/img25.jpg', alt='' style="width: 600px").m-auto
-      p.mb-5 Estos procedimientos complementan las medidas aplicadas al ingreso y durante las actividades desarrolladas en los galpones. Todas las actividades realizadas deben registrarse en los formatos establecidos por la empresa, lo que permite demostrar el cumplimiento de los procedimientos y facilitar la toma de decisiones frente a posibles desviaciones sanitarias. A continuación, se organizan los procedimientos básicos de bioseguridad de acuerdo con la frecuencia prevista para su ejecución:
+              img(src='@/assets/curso/temas/t1/img25.jpg', alt='' style="width: 500px").m-auto
+      #t_1_4
+      p.mb-4(data-aos="fade-right") Estos procedimientos complementan las medidas aplicadas al ingreso y durante las actividades desarrolladas en los galpones. Todas las actividades realizadas deben registrarse en los formatos establecidos por la empresa, lo que permite demostrar el cumplimiento de los procedimientos y facilitar la toma de decisiones frente a posibles desviaciones sanitarias. A continuación, se organizan los procedimientos básicos de bioseguridad de acuerdo con la frecuencia prevista para su ejecución:
       .bg-1
         .px-5
-          .row.justify-content-center.mb-5
+          .row.justify-content-center.mb-4(data-aos="fade-down")
             .col-xl-6
-              .titulo-sexto.color-acento-contenido.mb-2(data-aos="fade-right")
+              .titulo-sexto.color-acento-contenido.mb-2
                 h5 Tabla 1.
                 span Frecuencia de los procedimientos de bioseguridad
-              .tabla-a(data-aos="zoom-in")
+              .tabla-a
                 table
                   thead
                     tr
@@ -368,34 +371,34 @@
                     tr.ajuste-color-tabla
                       td.ajuste-border-tabla.texto-left.text-weight-bold Auditoría de bioseguridad
                       td.texto-left Según cronograma
-          p.mb-0 La definición de frecuencias facilita la planificación y el seguimiento de las actividades. No obstante, la efectividad del programa depende del cumplimiento sistemático de cada procedimiento y del registro oportuno de las acciones ejecutadas.
+          p.mb-0(data-aos="fade-right") La definición de frecuencias facilita la planificación y el seguimiento de las actividades. No obstante, la efectividad del programa depende del cumplimiento sistemático de cada procedimiento y del registro oportuno de las acciones ejecutadas.
           Separador
-          #t_1_5.titulo-segundo.color-acento-contenido(data-aos="fade-right")
+          .titulo-segundo.color-acento-contenido
             h2 1.5 Normatividad vigente
-          p.mb-5 La implementación de programas de bioseguridad en empresas avícolas debe cumplir las disposiciones establecidas por la legislación colombiana en materia #[b sanitaria, ambiental y de seguridad y salud en el trabajo].
-          .caja-4.mb-5(data-aos="flip-up")
+          p.mb-4(data-aos="fade-left") La implementación de programas de bioseguridad en empresas avícolas debe cumplir las disposiciones establecidas por la legislación colombiana en materia #[b sanitaria, ambiental y de seguridad y salud en el trabajo].
+          .caja-4.mb-5(data-aos="fade-down")
             .row.align-items-center
-              .col-xl-auto.col-md-2.mb-3.mb-lg-0.mb-md-0(data-aos="fade-right")
+              .col-xl-auto.col-md-2.mb-3.mb-lg-0.mb-md-0
                 figure
                   img(src='@/assets/curso/temas/t1/img26.svg', alt='' style="width: 85px").m-auto
               .col-xl.col-md-10
                 p.mb-0 El #[b Instituto Colombiano Agropecuario (ICA)] es la autoridad encargada de establecer los requisitos para la certificación de granjas bioseguras y de coordinar las acciones de vigilancia epidemiológica frente a enfermedades de control oficial.
-      .row.justify-content-center.align-items-center.mb-5
+      .row.justify-content-center.align-items-center.mb-4(data-aos="fade-left")
         .col-xl.mb-4.mb-lg-0
-          .caja-5(data-aos="fade-right")
+          .caja-5
             p.mb-0 Las #[b Buenas Prácticas Avícolas (BPA)] constituyen el marco técnico para garantizar condiciones adecuadas de producción, bienestar animal, inocuidad y protección ambiental. Adicionalmente, las empresas deben cumplir las disposiciones relacionadas con la gestión integral de residuos, el uso responsable de productos químicos, la protección de los trabajadores y la conservación de registros que evidencien la implementación del programa de bioseguridad.
-        .col-xl-auto.col-md-9.mb-4.mb-lg-0(data-aos="zoom-in")
+        .col-xl-auto.col-md-9.mb-4.mb-lg-0
           figure
-            img(src='@/assets/curso/temas/t1/img27.jpg', alt='' style="width: 300px").m-auto
+            img(src='@/assets/curso/temas/t1/img27.jpg', alt='' style="width: 340px").m-auto
         .col-xl-4
           p.mb-0 El cumplimiento de la normatividad no solo permite obtener certificaciones sanitarias, sino que fortalece la competitividad del sector avícola, facilita el acceso a mercados y contribuye a la prevención de enfermedades de importancia económica y en salud pública. A continuación, se relacionan las disposiciones y los referentes normativos incluidos para la implementación de la bioseguridad en las explotaciones avícolas:
       .bg-carrusel
         .px-5
-          .row.align-items-center.mb-5
-            .col-xl-4(data-aos="fade-right")
+          .row.align-items-center.mb-4
+            .col-xl-4
               figure.d-none.d-xl-block
                 img(src='@/assets/curso/temas/t1/img28.png', alt='' style="max-width: 400px").m-auto
-            .col-xl-8(data-aos="fade-left")
+            .col-xl-8
               SlyderF(columnas="col-lg-6 col-xl-6")
                 .tarjeta.color-acento-botones.fit___card-sinbordes
                   .row.justify-content-center.mb-4
@@ -433,16 +436,16 @@
                       img(src='@/assets/curso/temas/t1/img34.png').m-auto
                   h4.mb-3.estilo-text Programas de Buenas Prácticas Avícolas (BPA) del ICA
                   p.mb-0.text-center Requisitos técnicos para la producción avícola segura.
-      
-      p La aplicación de estos referentes debe integrarse con los procedimientos internos de la empresa y con las medidas de prevención, seguimiento y control que conforman el programa de bioseguridad.
-      .row.justify-content-center.align-items-center.mb-0
+          p(data-aos="fade-left") La aplicación de estos referentes debe integrarse con los procedimientos internos de la empresa y con las medidas de prevención, seguimiento y control que conforman el programa de bioseguridad.
+      .row.justify-content-center.align-items-center.mb-0(data-aos="fade-right")
         .col-xl
-          .caja-1(data-aos="fade-right").mb-3
+          .caja-1.mb-3
             p.mb-0 La #[b bioseguridad constituye el eje central de la producción avícola moderna] y representa la estrategia más eficaz para prevenir enfermedades, proteger la salud de las aves y de las personas, garantizar la inocuidad de los productos y mejorar la eficiencia productiva.
           p.mb-0 Su éxito depende de la integración de infraestructura adecuada, procedimientos estandarizados, capacitación del personal, monitoreo permanente y cumplimiento de la normatividad vigente. Estos componentes promueven una #[b cultura de prevención y mejora continua] en las empresas avícolas y fortalecen la sostenibilidad del sistema productivo.
-        .col-xl-auto.col-md-9.mb-4.mb-lg-0(data-aos="fade-left")
+        .col-xl-auto.col-md-9.mb-4.mb-lg-0
           figure
-            img(src='@/assets/curso/temas/t1/img35.jpg', alt='' style="width: 500px").m-auto
+            img(src='@/assets/curso/temas/t1/img35.jpg', alt='' style="width: 400px").m-auto
+      #t_1_5
 
 </template>
 
