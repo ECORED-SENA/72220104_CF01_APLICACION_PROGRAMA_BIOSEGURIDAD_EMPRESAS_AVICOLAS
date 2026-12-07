@@ -292,7 +292,7 @@
       .caja-3.mb-4
         .row.align-items-center
           .col-xl.order-2.order-lg-1.caja-2_p(data-aos="fade-right")
-            p() Dentro de los galpones se debe restringir el tránsito innecesario de personas, mantener el uso permanente de elementos de protección personal y cumplir estrictamente los protocolos de limpieza y desinfección establecidos mediante los #[b procedimientos operativos estandarizados sanitarios (POES)]. El programa de bioseguridad debe incluir procedimientos relacionados con:
+            p() Dentro de los galpones se debe restringir el tránsito innecesario de personas, mantener el uso permanente de elementos de protección personal y cumplir estrictamente los protocolos de limpieza y desinfección establecidos mediante las #[b prácticas operativas estandarizadas sanitarias (POES)]. El programa de bioseguridad debe incluir procedimientos relacionados con:
             ul.fa-ul.estilo___ul.mb-0
               li.mb-0
                 span.fa-li

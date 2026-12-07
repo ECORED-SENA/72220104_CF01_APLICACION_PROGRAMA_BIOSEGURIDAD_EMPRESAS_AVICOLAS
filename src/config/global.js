@@ -70,7 +70,7 @@ export default {
         nombreRuta: 'tema2',
         numero: '2',
         titulo:
-          'Procedimientos Operativos Estandarizados Sanitarios (POES) y Buenas Prácticas Avícolas (BPA)',
+          'Prácticas Operativas Estandarizadas Sanitarias (POES) y Buenas Prácticas Avícolas (BPA)',
         desarrolloContenidos: true,
         subMenu: [
           {

@@ -5,13 +5,13 @@
       .titulo-principal.color-acento-contenido(data-aos="flip-up")
         .titulo-principal__numero
           span 2
-        h1 Procedimientos Operativos Estandarizados Sanitarios (POES) y Buenas Prácticas Avícolas (BPA)
-      p(data-aos="fade-left") La implementación de los #[b Procedimientos Operativos Estandarizados Sanitarios (POES)] y de las #[b Buenas Prácticas Avícolas (BPA)] constituye uno de los pilares de la bioseguridad en las empresas avícolas. Estas herramientas orientan el desarrollo de las actividades sanitarias y productivas bajo criterios técnicos, contribuyendo a la prevención de riesgos, la protección de la salud de las aves y el aseguramiento de la inocuidad de los productos.
+        h1 Prácticas Operativas Estandarizadas Sanitarias (POES) y Buenas Prácticas Avícolas (BPA)
+      p(data-aos="fade-left") La implementación de las #[b Prácticas Operativas Estandarizadas Sanitarias (POES)] y de las #[b Buenas Prácticas Avícolas (BPA)] constituye uno de los pilares de la bioseguridad en las empresas avícolas. Estas herramientas orientan el desarrollo de las actividades sanitarias y productivas bajo criterios técnicos, contribuyendo a la prevención de riesgos, la protección de la salud de las aves y el aseguramiento de la inocuidad de los productos.
       p.mb-0(data-aos="fade-right") Los POES establecen procedimientos específicos para la ejecución de las actividades sanitarias, mientras que las BPA proporcionan un marco integral para la gestión de la producción avícola. Su aplicación conjunta facilita el control de los procesos, la asignación de responsabilidades y el mantenimiento de registros que permiten verificar el cumplimiento de las medidas implementadas.
       Separador
       #t_2_1.titulo-segundo.color-acento-contenido(data-aos="fade-right")
         h2 2.1 Concepto y objetivos
-      p.mb-4(data-aos="fade-left") Los #[b Procedimientos Operativos Estandarizados Sanitarios (POES)] son documentos técnicos que establecen, de forma clara y secuencial, los procedimientos de limpieza, desinfección, higiene y control sanitario que deben aplicarse en las diferentes áreas de la empresa avícola. Su finalidad es reducir la variabilidad en la ejecución de las actividades y controlar los riesgos de contaminación.
+      p.mb-4(data-aos="fade-left") Las #[b Prácticas Operativas Estandarizadas Sanitarias (POES)] son documentos técnicos que establecen, de forma clara y secuencial, los procedimientos de limpieza, desinfección, higiene y control sanitario que deben aplicarse en las diferentes áreas de la empresa avícola. Su finalidad es reducir la variabilidad en la ejecución de las actividades y controlar los riesgos de contaminación.
       .caja-2.color-1.mb-4(data-aos="zoom-in")
         .row.align-items-center
           .col-xl-auto
