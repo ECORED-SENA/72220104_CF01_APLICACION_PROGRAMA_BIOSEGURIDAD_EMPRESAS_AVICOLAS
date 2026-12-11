@@ -197,7 +197,7 @@
               figure
                 img(src='@/assets/curso/temas/t8/img10.png', alt="" ).m-auto
             .col-xl-7.order-1.order-lg-2.mb-4.mb-lg-0
-              h4.txt--purpura.mb-4 Rendering
+              h4.txt--purpura.mb-4 #[i Rendering]
               p.mb-0 Permite el aprovechamiento industrial. Debe realizarse en plantas autorizadas.
         .py-3.py-md-4(titulo="Incineración")
           .row.justify-content-center.align-items-center

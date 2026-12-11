@@ -413,7 +413,7 @@
       .row.justify-content-center.align-items-center.mb-4
         .col-xl.mb-4.mb-lg-0(data-aos="fade-right")
           .caja-1.ajuste-5
-            La #[b dosificación] consiste en preparar correctamente las soluciones de detergentes y desinfectantes de acuerdo con las concentraciones establecidas por el fabricante. Una concentración inferior disminuye la eficacia del producto, mientras que una concentración excesiva incrementa los costos, favorece la corrosión de equipos y puede representar riesgos para la salud de las aves y del personal. Para realizar una dosificación adecuada, es necesario conocer las unidades de medida, utilizar recipientes graduados y efectuar los cálculos correspondientes. Las unidades de uso más frecuente son:
+            p La dosificación consiste en preparar correctamente las soluciones de detergentes y desinfectantes de acuerdo con las concentraciones establecidas por el fabricante. Una concentración inferior disminuye la eficacia del producto, mientras que una concentración excesiva incrementa los costos, favorece la corrosión de equipos y puede representar riesgos para la salud de las aves y del personal. Para realizar una dosificación adecuada, es necesario conocer las unidades de medida, utilizar recipientes graduados y efectuar los cálculos correspondientes. Las unidades de uso más frecuente son:
             ul.fa-ul.estilo___ul.mb-0
               li.mb-2
                 span.fa-li

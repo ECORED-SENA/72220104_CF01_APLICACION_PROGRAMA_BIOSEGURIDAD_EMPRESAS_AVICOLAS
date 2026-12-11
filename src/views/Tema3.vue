@@ -259,7 +259,7 @@
                     .col-8
                       img(src='@/assets/curso/temas/t3/img23.svg' style="max-width: 90px").m-auto
                   h4.mb-3.estilo-text Facilita la limpieza y desinfección
-                  p.mb-0.text-center Mayor eficacia de los POES.
+                  p.mb-0.text-center Mayor eficacia de las POES.
                 .tarjeta.color-acento-botones.p-4
                   .row.justify-content-center.mb-3
                     .col-8

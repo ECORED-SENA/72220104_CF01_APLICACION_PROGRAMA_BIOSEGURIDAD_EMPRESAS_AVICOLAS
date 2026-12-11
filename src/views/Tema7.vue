@@ -138,19 +138,19 @@
               li.mb-1
                 span.fa-li
                   i.fas.fa-feather-alt
+                | Cloración.
+              li.mb-1
+                span.fa-li
+                  i.fas.fa-feather-alt
                 | Uso de peróxido de hidrógeno.
               li.mb-1
                 span.fa-li
                   i.fas.fa-feather-alt
                 | Acidificación controlada.
-              li.mb-1
-                span.fa-li
-                  i.fas.fa-feather-alt
-                | Desinfección mediante luz ultravioleta en algunos sistemas tecnificados.
               li.mb-0
                 span.fa-li
                   i.fas.fa-feather-alt
-                | La cloración continúa.
+                | Desinfección mediante luz ultravioleta en algunos sistemas tecnificados.
         .col-xl-auto.col-md-9(data-aos="fade-left")
           figure
             img(src='@/assets/curso/temas/t7/img6.png', alt='' style="width: 370px").m-auto

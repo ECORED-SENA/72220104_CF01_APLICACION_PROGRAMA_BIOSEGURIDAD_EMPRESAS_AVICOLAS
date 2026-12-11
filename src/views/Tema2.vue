@@ -7,7 +7,7 @@
           span 2
         h1 Prácticas Operativas Estandarizadas Sanitarias (POES) y Buenas Prácticas Avícolas (BPA)
       p(data-aos="fade-left") La implementación de las #[b Prácticas Operativas Estandarizadas Sanitarias (POES)] y de las #[b Buenas Prácticas Avícolas (BPA)] constituye uno de los pilares de la bioseguridad en las empresas avícolas. Estas herramientas orientan el desarrollo de las actividades sanitarias y productivas bajo criterios técnicos, contribuyendo a la prevención de riesgos, la protección de la salud de las aves y el aseguramiento de la inocuidad de los productos.
-      p.mb-0(data-aos="fade-right") Los POES establecen procedimientos específicos para la ejecución de las actividades sanitarias, mientras que las BPA proporcionan un marco integral para la gestión de la producción avícola. Su aplicación conjunta facilita el control de los procesos, la asignación de responsabilidades y el mantenimiento de registros que permiten verificar el cumplimiento de las medidas implementadas.
+      p.mb-0(data-aos="fade-right") Las POES establecen procedimientos específicos para la ejecución de las actividades sanitarias, mientras que las BPA proporcionan un marco integral para la gestión de la producción avícola. Su aplicación conjunta facilita el control de los procesos, la asignación de responsabilidades y el mantenimiento de registros que permiten verificar el cumplimiento de las medidas implementadas.
       Separador
       #t_2_1.titulo-segundo.color-acento-contenido(data-aos="fade-right")
         h2 2.1 Concepto y objetivos
@@ -18,7 +18,7 @@
             figure
               img(src='@/assets/curso/temas/t2/img1.png', alt='' style="width: 400px").m-auto
           .col-xl.caja-2_p
-            p Por su parte, las #[b Buenas Prácticas Avícolas (BPA)] corresponden al conjunto de principios y requisitos técnicos orientados a garantizar una producción segura, eficiente y sostenible. Comprenden aspectos relacionados con la infraestructura, la bioseguridad, el bienestar animal, la alimentación, el manejo sanitario, el uso responsable de medicamentos veterinarios, la gestión ambiental y la capacitación del personal. Los principales objetivos de los POES y las BPA son:
+            p Por su parte, las #[b Buenas Prácticas Avícolas (BPA)] corresponden al conjunto de principios y requisitos técnicos orientados a garantizar una producción segura, eficiente y sostenible. Comprenden aspectos relacionados con la infraestructura, la bioseguridad, el bienestar animal, la alimentación, el manejo sanitario, el uso responsable de medicamentos veterinarios, la gestión ambiental y la capacitación del personal. Los principales objetivos de las POES y las BPA son:
             ul.fa-ul.estilo___ul.mb-0
               li.mb-0
                 span.fa-li
@@ -45,14 +45,14 @@
                   i.fas.fa-feather-alt
                 | Asegurar el cumplimiento de los requisitos establecidos por el #[b Instituto Colombiano Agropecuario (ICA)].
       p(data-aos="fade-right") El cumplimiento de estos objetivos permite organizar las acciones sanitarias y productivas, definiendo procedimientos, controles y responsabilidades dentro de la empresa avícola.
-      p.mb-4(data-aos="fade-right") A continuación, se presentan las principales diferencias entre los POES y las BPA, considerando su finalidad, alcance, aplicación, documentación y responsables.
+      p.mb-4(data-aos="fade-right") A continuación, se presentan las principales diferencias entre las POES y las BPA, considerando su finalidad, alcance, aplicación, documentación y responsables.
       .bg-2
         .px-5
           .row.justify-content-center.mb-4
             .col-xl-8
               .titulo-sexto.color-acento-contenido.mb-2(data-aos="fade-right")
                 h5 Tabla 2.
-                span Comparación entre los POES y las BPA en la producción avícola
+                span Comparación entre las POES y las BPA en la producción avícola
               .tabla-a(data-aos="zoom-in")
                 table
                   thead
@@ -81,7 +81,7 @@
                       td.ajuste-border-tabla.texto-left.text-weight-bold Responsable
                       td.ajuste-border-tabla.texto-left Personal operativo.
                       td.texto-left Toda la organización.
-          p.mb-0(data-aos="fade-left") Esta diferenciación permite comprender que los POES se concentran principalmente en la estandarización de las operaciones sanitarias, mientras que las BPA abarcan de manera integral los diferentes componentes del sistema productivo.
+          p.mb-0(data-aos="fade-left") Esta diferenciación permite comprender que las POES se concentran principalmente en la estandarización de las operaciones sanitarias, mientras que las BPA abarcan de manera integral los diferentes componentes del sistema productivo.
       Separador
       #t_2_2.titulo-segundo.color-acento-contenido(data-aos="fade-right")
         h2 2.2 Ventajas
@@ -263,7 +263,7 @@
             img(src='@/assets/curso/temas/t2/img19.png', alt='' style="width: 500px").m-auto
         .col-xl
           .caja-1.color-1.ajuste-1(data-aos="fade-left")
-            p La eficacia de los POES y las BPA depende del #[b seguimiento permanente de su cumplimiento]. La verificación permite determinar si los procedimientos se ejecutan de acuerdo con lo establecido e identificar oportunamente posibles desviaciones que requieran acciones de mejoramiento. La verificación debe realizarse mediante:
+            p La eficacia de las POES y las BPA depende del #[b seguimiento permanente de su cumplimiento]. La verificación permite determinar si los procedimientos se ejecutan de acuerdo con lo establecido e identificar oportunamente posibles desviaciones que requieran acciones de mejoramiento. La verificación debe realizarse mediante:
             ul.fa-ul.estilo___ul.mb-0
               li.mb-0
                 span.fa-li
@@ -353,11 +353,11 @@
       .row.justify-content-center.align-items-center.mb-3
         .col-xl(data-aos="fade-right")
           .caja-1.color-2.ajuste-2
-            p.mb-0 Los POES y las BPA deben implementarse conforme a la legislación colombiana aplicable al sector avícola. El #[b Instituto Colombiano Agropecuario (ICA)] establece los requisitos para la certificación de granjas bioseguras y verifica el cumplimiento de las Buenas Prácticas Avícolas.
+            p.mb-0 Las POES y las BPA deben implementarse conforme a la legislación colombiana aplicable al sector avícola. El #[b Instituto Colombiano Agropecuario (ICA)] establece los requisitos para la certificación de granjas bioseguras y verifica el cumplimiento de las Buenas Prácticas Avícolas.
         .col-xl-auto.col-md-9.mb-4.mb-lg-0(data-aos="fade-left")
           figure
             img(src='@/assets/curso/temas/t2/img29.jpg', alt='' style="width: 600px").m-auto
-      p.mb-4(data-aos="fade-right") Adicionalmente, deben considerarse las disposiciones relacionadas con inocuidad, bienestar animal, gestión ambiental y seguridad y salud en el trabajo. Estos referentes orientan diferentes componentes de la gestión sanitaria y productiva de las empresas avícolas. A continuación, se presentan las disposiciones y los lineamientos incluidos como referentes para la implementación de los POES y las BPA:
+      p.mb-4(data-aos="fade-right") Adicionalmente, deben considerarse las disposiciones relacionadas con inocuidad, bienestar animal, gestión ambiental y seguridad y salud en el trabajo. Estos referentes orientan diferentes componentes de la gestión sanitaria y productiva de las empresas avícolas. A continuación, se presentan las disposiciones y los lineamientos incluidos como referentes para la implementación de las POES y las BPA:
       .bg-carrusel.mb-4
         .px-5
           .row.align-items-center
